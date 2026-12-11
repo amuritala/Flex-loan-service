@@ -1,0 +1,157 @@
+
+package com.techstackng.corebanking.stub;
+
+import jakarta.xml.bind.annotation.XmlAccessType;
+import jakarta.xml.bind.annotation.XmlAccessorType;
+import jakarta.xml.bind.annotation.XmlElement;
+import jakarta.xml.bind.annotation.XmlRootElement;
+import jakarta.xml.bind.annotation.XmlType;
+
+
+/**
+ * <p>Java class for anonymous complex type.
+ * 
+ * <p>The following schema fragment specifies the expected content contained within this class.
+ * 
+ * <pre>
+ * &lt;complexType&gt;
+ *   &lt;complexContent&gt;
+ *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *       &lt;sequence&gt;
+ *         &lt;element name="FCUBS_HEADER" type="{http://fcubs.ofss.com/service/FCUBSCLService}FCUBS_HEADERType"/&gt;
+ *         &lt;element name="FCUBS_BODY"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="Cltms-Promotion-Master-IO" type="{http://fcubs.ofss.com/service/FCUBSCLService}Promotions-Modify-IO-Type"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *       &lt;/sequence&gt;
+ *     &lt;/restriction&gt;
+ *   &lt;/complexContent&gt;
+ * &lt;/complexType&gt;
+ * </pre>
+ * 
+ * 
+ */
+@XmlAccessorType(XmlAccessType.FIELD)
+@XmlType(name = "", propOrder = {
+    "fcubsheader",
+    "fcubsbody"
+})
+@XmlRootElement(name = "MODIFYPROMOTIONS_IOPK_REQ")
+public class MODIFYPROMOTIONSIOPKREQ {
+
+    @XmlElement(name = "FCUBS_HEADER", required = true)
+    protected FCUBSHEADERType fcubsheader;
+    @XmlElement(name = "FCUBS_BODY", required = true)
+    protected MODIFYPROMOTIONSIOPKREQ.FCUBSBODY fcubsbody;
+
+    /**
+     * Gets the value of the fcubsheader property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link FCUBSHEADERType }
+     *     
+     */
+    public FCUBSHEADERType getFCUBSHEADER() {
+        return fcubsheader;
+    }
+
+    /**
+     * Sets the value of the fcubsheader property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link FCUBSHEADERType }
+     *     
+     */
+    public void setFCUBSHEADER(FCUBSHEADERType value) {
+        this.fcubsheader = value;
+    }
+
+    /**
+     * Gets the value of the fcubsbody property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link MODIFYPROMOTIONSIOPKREQ.FCUBSBODY }
+     *     
+     */
+    public MODIFYPROMOTIONSIOPKREQ.FCUBSBODY getFCUBSBODY() {
+        return fcubsbody;
+    }
+
+    /**
+     * Sets the value of the fcubsbody property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link MODIFYPROMOTIONSIOPKREQ.FCUBSBODY }
+     *     
+     */
+    public void setFCUBSBODY(MODIFYPROMOTIONSIOPKREQ.FCUBSBODY value) {
+        this.fcubsbody = value;
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="Cltms-Promotion-Master-IO" type="{http://fcubs.ofss.com/service/FCUBSCLService}Promotions-Modify-IO-Type"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "cltmsPromotionMasterIO"
+    })
+    public static class FCUBSBODY {
+
+        @XmlElement(name = "Cltms-Promotion-Master-IO", required = true)
+        protected PromotionsModifyIOType cltmsPromotionMasterIO;
+
+        /**
+         * Gets the value of the cltmsPromotionMasterIO property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link PromotionsModifyIOType }
+         *     
+         */
+        public PromotionsModifyIOType getCltmsPromotionMasterIO() {
+            return cltmsPromotionMasterIO;
+        }
+
+        /**
+         * Sets the value of the cltmsPromotionMasterIO property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link PromotionsModifyIOType }
+         *     
+         */
+        public void setCltmsPromotionMasterIO(PromotionsModifyIOType value) {
+            this.cltmsPromotionMasterIO = value;
+        }
+
+    }
+
+}

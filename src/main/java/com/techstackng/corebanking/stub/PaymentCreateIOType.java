@@ -1,0 +1,6262 @@
+
+package com.techstackng.corebanking.stub;
+
+import java.math.BigDecimal;
+import java.util.ArrayList;
+import java.util.List;
+import javax.xml.datatype.XMLGregorianCalendar;
+import jakarta.xml.bind.annotation.XmlAccessType;
+import jakarta.xml.bind.annotation.XmlAccessorType;
+import jakarta.xml.bind.annotation.XmlElement;
+import jakarta.xml.bind.annotation.XmlSchemaType;
+import jakarta.xml.bind.annotation.XmlType;
+
+
+/**
+ * <p>Java class for Payment-Create-IO-Type complex type.
+ * 
+ * <p>The following schema fragment specifies the expected content contained within this class.
+ * 
+ * <pre>
+ * &lt;complexType name="Payment-Create-IO-Type"&gt;
+ *   &lt;complexContent&gt;
+ *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *       &lt;sequence&gt;
+ *         &lt;element name="ACTNO" type="{http://www.w3.org/2001/XMLSchema}string"/&gt;
+ *         &lt;element name="LNBRN" type="{http://www.w3.org/2001/XMLSchema}string"/&gt;
+ *         &lt;element name="ESN" type="{http://www.w3.org/2001/XMLSchema}decimal"/&gt;
+ *         &lt;element name="VALDT" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *         &lt;element name="EXECDT" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *         &lt;element name="LMTDT" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *         &lt;element name="INSTPMT" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *         &lt;element name="COLAGNT" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *         &lt;element name="RECOMPBAS" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *         &lt;element name="TXNSTAT" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *         &lt;element name="AUTHSTAT" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *         &lt;element name="CLOSE_RVLNG_LOAN" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *         &lt;element name="INTEREST_PAYBACK" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *         &lt;element name="PAYMNTYP" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *         &lt;element name="ALLOCATE_AT_ONCE" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *         &lt;element name="Settelments" maxOccurs="unbounded" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="RVRSD" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="STLMOD" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="STLCCY" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="STLAMT" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="LONCCYEQV" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="EXRATE" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="STLBRN" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="STLPRD" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="INSTNO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ENDPNT" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="CRDNO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="EXTRACCNO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="EXTRACCNAME" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="CLGBKCR" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="CLRBRN" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="SECTORCD" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ROUTNO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="NEGOTIATEDRATE" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="NEGOTIATIONREFNO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="REM_ACC_NO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="STLACC" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="Compstld" maxOccurs="unbounded" minOccurs="0"&gt;
+ *                     &lt;complexType&gt;
+ *                       &lt;complexContent&gt;
+ *                         &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                           &lt;sequence&gt;
+ *                             &lt;element name="COMPNAME" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                             &lt;element name="COMOCCYEQV" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                           &lt;/sequence&gt;
+ *                         &lt;/restriction&gt;
+ *                       &lt;/complexContent&gt;
+ *                     &lt;/complexType&gt;
+ *                   &lt;/element&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Compsummary" maxOccurs="unbounded" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="AMTWVD" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="AMTCAP" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="AMTPAID" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Penalrates" maxOccurs="unbounded" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="EFFDT" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *                   &lt;element name="UDEVAL" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Chklist" maxOccurs="unbounded" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="CHKED" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Rmk" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="RMK1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RMK2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RMK3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RMK4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RMK5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RMK6" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RMK7" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RMK8" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RMK9" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RMK10" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Udfval" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="FLDCHAR1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR7" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR8" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR9" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR10" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR11" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR12" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR13" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR14" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR16" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR17" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR18" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR19" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDCHAR20" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM1" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM2" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM3" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM4" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM5" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM6" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM7" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM8" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM9" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM10" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM11" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM12" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM13" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM14" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM15" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM16" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM19" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNUM20" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDDT1" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDDT2" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDDT3" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDDT4" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDDT5" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDDT6" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDDT7" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDDT8" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDDT9" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Reverse" maxOccurs="unbounded" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="RVRSD" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Total" maxOccurs="unbounded" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Col-Link" maxOccurs="unbounded" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="ACCOUNT_NUMBER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="BRANCH_CODE" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="REINSTATE_ORDER" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="AUTO_CLOSE_COLLATERAL1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="LIABILITY_NO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Clvws-Account-Udf-Dat" maxOccurs="unbounded" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="FIELD_VALUE" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNAME" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Clvws-Account-Udf-Num" maxOccurs="unbounded" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="FIELD_VALUE" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNAME" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Clvws-Account-Udf-Char" maxOccurs="unbounded" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="FIELD_VALUE" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="FLDNAME" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Advices" maxOccurs="unbounded" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="MSG_TYPE" type="{http://www.w3.org/2001/XMLSchema}string"/&gt;
+ *                   &lt;element name="SUPPRESS" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="PRIORITY" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Swift-Settlement" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="TRANSFER_TYPE" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="COVER_REQUIRED" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="OUR_CORRESPONDENT" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RECEIVER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="INT_REIM_INST1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="INT_REIM_INST2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="INT_REIM_INST3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="INT_REIM_INST4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RCVR_CORRESP1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RCVR_CORRESP2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RCVR_CORRESP3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RCVR_CORRESP4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="INTERMEDIARY1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="INTERMEDIARY2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="INTERMEDIARY3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="INTERMEDIARY4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ACC_WITH_INSTN1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ACC_WITH_INSTN2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ACC_WITH_INSTN3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ACC_WITH_INSTN4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="PAYMENT_DETAILS1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="PAYMENT_DETAILS2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="PAYMENT_DETAILS3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="PAYMENT_DETAILS4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="SNDR_TO_RCVR_INFO1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="SNDR_TO_RCVR_INFO2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="SNDR_TO_RCVR_INFO3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="SNDR_TO_RCVR_INFO4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="SNDR_TO_RCVR_INFO5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="SNDR_TO_RCVR_INFO6" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ORDERING_INSTITUTION1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ORDERING_INSTITUTION2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ORDERING_INSTITUTION3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ORDERING_INSTITUTION4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ORDERING_CUSTOMER1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ORDERING_CUSTOMER2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ORDERING_CUSTOMER3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ORDERING_CUSTOMER4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="BENEF_INSTITUTION1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="BENEF_INSTITUTION2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="BENEF_INSTITUTION3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="BENEF_INSTITUTION4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ULT_BENEFICIARY1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ULT_BENEFICIARY2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ULT_BENEFICIARY3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ULT_BENEFICIARY4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ACC_WITH_INSTN5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="BENEF_INSTITUTION5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="INTERMEDIARY5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="INT_REIM_INST5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ORDERING_CUSTOMER5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ORDERING_INSTITUTION5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="RCVR_CORRESP5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="ULT_BENEFICIARY5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="BENEF_INST1_FOR_COVER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="BENEF_INST2_FOR_COVER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="BENEF_INST3_FOR_COVER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="BENEF_INST4_FOR_COVER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="BENEF_INST5_FOR_COVER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="CHARGES_DETAILS" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="REGREP1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="REGREP2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                   &lt;element name="REGREP3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *         &lt;element name="Suppress" maxOccurs="unbounded" minOccurs="0"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *       &lt;/sequence&gt;
+ *     &lt;/restriction&gt;
+ *   &lt;/complexContent&gt;
+ * &lt;/complexType&gt;
+ * </pre>
+ * 
+ * 
+ */
+@XmlAccessorType(XmlAccessType.FIELD)
+@XmlType(name = "Payment-Create-IO-Type", propOrder = {
+    "actno",
+    "lnbrn",
+    "esn",
+    "valdt",
+    "execdt",
+    "lmtdt",
+    "instpmt",
+    "colagnt",
+    "recompbas",
+    "txnstat",
+    "authstat",
+    "closervlngloan",
+    "interestpayback",
+    "paymntyp",
+    "allocateatonce",
+    "settelments",
+    "compsummary",
+    "penalrates",
+    "chklist",
+    "rmk",
+    "udfval",
+    "reverse",
+    "total",
+    "colLink",
+    "clvwsAccountUdfDat",
+    "clvwsAccountUdfNum",
+    "clvwsAccountUdfChar",
+    "advices",
+    "swiftSettlement",
+    "suppress"
+})
+public class PaymentCreateIOType {
+
+    @XmlElement(name = "ACTNO", required = true)
+    protected String actno;
+    @XmlElement(name = "LNBRN", required = true)
+    protected String lnbrn;
+    @XmlElement(name = "ESN", required = true)
+    protected BigDecimal esn;
+    @XmlElement(name = "VALDT")
+    @XmlSchemaType(name = "date")
+    protected XMLGregorianCalendar valdt;
+    @XmlElement(name = "EXECDT")
+    @XmlSchemaType(name = "date")
+    protected XMLGregorianCalendar execdt;
+    @XmlElement(name = "LMTDT")
+    @XmlSchemaType(name = "date")
+    protected XMLGregorianCalendar lmtdt;
+    @XmlElement(name = "INSTPMT")
+    protected String instpmt;
+    @XmlElement(name = "COLAGNT")
+    protected String colagnt;
+    @XmlElement(name = "RECOMPBAS")
+    protected String recompbas;
+    @XmlElement(name = "TXNSTAT")
+    protected String txnstat;
+    @XmlElement(name = "AUTHSTAT")
+    protected String authstat;
+    @XmlElement(name = "CLOSE_RVLNG_LOAN")
+    protected String closervlngloan;
+    @XmlElement(name = "INTEREST_PAYBACK")
+    protected String interestpayback;
+    @XmlElement(name = "PAYMNTYP")
+    protected String paymntyp;
+    @XmlElement(name = "ALLOCATE_AT_ONCE")
+    protected String allocateatonce;
+    @XmlElement(name = "Settelments")
+    protected List<PaymentCreateIOType.Settelments> settelments;
+    @XmlElement(name = "Compsummary")
+    protected List<PaymentCreateIOType.Compsummary> compsummary;
+    @XmlElement(name = "Penalrates")
+    protected List<PaymentCreateIOType.Penalrates> penalrates;
+    @XmlElement(name = "Chklist")
+    protected List<PaymentCreateIOType.Chklist> chklist;
+    @XmlElement(name = "Rmk")
+    protected PaymentCreateIOType.Rmk rmk;
+    @XmlElement(name = "Udfval")
+    protected PaymentCreateIOType.Udfval udfval;
+    @XmlElement(name = "Reverse")
+    protected List<PaymentCreateIOType.Reverse> reverse;
+    @XmlElement(name = "Total")
+    protected List<PaymentCreateIOType.Total> total;
+    @XmlElement(name = "Col-Link")
+    protected List<PaymentCreateIOType.ColLink> colLink;
+    @XmlElement(name = "Clvws-Account-Udf-Dat")
+    protected List<PaymentCreateIOType.ClvwsAccountUdfDat> clvwsAccountUdfDat;
+    @XmlElement(name = "Clvws-Account-Udf-Num")
+    protected List<PaymentCreateIOType.ClvwsAccountUdfNum> clvwsAccountUdfNum;
+    @XmlElement(name = "Clvws-Account-Udf-Char")
+    protected List<PaymentCreateIOType.ClvwsAccountUdfChar> clvwsAccountUdfChar;
+    @XmlElement(name = "Advices")
+    protected List<PaymentCreateIOType.Advices> advices;
+    @XmlElement(name = "Swift-Settlement")
+    protected PaymentCreateIOType.SwiftSettlement swiftSettlement;
+    @XmlElement(name = "Suppress")
+    protected List<PaymentCreateIOType.Suppress> suppress;
+
+    /**
+     * Gets the value of the actno property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getACTNO() {
+        return actno;
+    }
+
+    /**
+     * Sets the value of the actno property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setACTNO(String value) {
+        this.actno = value;
+    }
+
+    /**
+     * Gets the value of the lnbrn property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getLNBRN() {
+        return lnbrn;
+    }
+
+    /**
+     * Sets the value of the lnbrn property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setLNBRN(String value) {
+        this.lnbrn = value;
+    }
+
+    /**
+     * Gets the value of the esn property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link BigDecimal }
+     *     
+     */
+    public BigDecimal getESN() {
+        return esn;
+    }
+
+    /**
+     * Sets the value of the esn property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link BigDecimal }
+     *     
+     */
+    public void setESN(BigDecimal value) {
+        this.esn = value;
+    }
+
+    /**
+     * Gets the value of the valdt property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link XMLGregorianCalendar }
+     *     
+     */
+    public XMLGregorianCalendar getVALDT() {
+        return valdt;
+    }
+
+    /**
+     * Sets the value of the valdt property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link XMLGregorianCalendar }
+     *     
+     */
+    public void setVALDT(XMLGregorianCalendar value) {
+        this.valdt = value;
+    }
+
+    /**
+     * Gets the value of the execdt property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link XMLGregorianCalendar }
+     *     
+     */
+    public XMLGregorianCalendar getEXECDT() {
+        return execdt;
+    }
+
+    /**
+     * Sets the value of the execdt property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link XMLGregorianCalendar }
+     *     
+     */
+    public void setEXECDT(XMLGregorianCalendar value) {
+        this.execdt = value;
+    }
+
+    /**
+     * Gets the value of the lmtdt property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link XMLGregorianCalendar }
+     *     
+     */
+    public XMLGregorianCalendar getLMTDT() {
+        return lmtdt;
+    }
+
+    /**
+     * Sets the value of the lmtdt property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link XMLGregorianCalendar }
+     *     
+     */
+    public void setLMTDT(XMLGregorianCalendar value) {
+        this.lmtdt = value;
+    }
+
+    /**
+     * Gets the value of the instpmt property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getINSTPMT() {
+        return instpmt;
+    }
+
+    /**
+     * Sets the value of the instpmt property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setINSTPMT(String value) {
+        this.instpmt = value;
+    }
+
+    /**
+     * Gets the value of the colagnt property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getCOLAGNT() {
+        return colagnt;
+    }
+
+    /**
+     * Sets the value of the colagnt property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setCOLAGNT(String value) {
+        this.colagnt = value;
+    }
+
+    /**
+     * Gets the value of the recompbas property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getRECOMPBAS() {
+        return recompbas;
+    }
+
+    /**
+     * Sets the value of the recompbas property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setRECOMPBAS(String value) {
+        this.recompbas = value;
+    }
+
+    /**
+     * Gets the value of the txnstat property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getTXNSTAT() {
+        return txnstat;
+    }
+
+    /**
+     * Sets the value of the txnstat property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setTXNSTAT(String value) {
+        this.txnstat = value;
+    }
+
+    /**
+     * Gets the value of the authstat property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getAUTHSTAT() {
+        return authstat;
+    }
+
+    /**
+     * Sets the value of the authstat property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setAUTHSTAT(String value) {
+        this.authstat = value;
+    }
+
+    /**
+     * Gets the value of the closervlngloan property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getCLOSERVLNGLOAN() {
+        return closervlngloan;
+    }
+
+    /**
+     * Sets the value of the closervlngloan property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setCLOSERVLNGLOAN(String value) {
+        this.closervlngloan = value;
+    }
+
+    /**
+     * Gets the value of the interestpayback property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getINTERESTPAYBACK() {
+        return interestpayback;
+    }
+
+    /**
+     * Sets the value of the interestpayback property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setINTERESTPAYBACK(String value) {
+        this.interestpayback = value;
+    }
+
+    /**
+     * Gets the value of the paymntyp property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getPAYMNTYP() {
+        return paymntyp;
+    }
+
+    /**
+     * Sets the value of the paymntyp property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setPAYMNTYP(String value) {
+        this.paymntyp = value;
+    }
+
+    /**
+     * Gets the value of the allocateatonce property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getALLOCATEATONCE() {
+        return allocateatonce;
+    }
+
+    /**
+     * Sets the value of the allocateatonce property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setALLOCATEATONCE(String value) {
+        this.allocateatonce = value;
+    }
+
+    /**
+     * Gets the value of the settelments property.
+     * 
+     * <p>
+     * This accessor method returns a reference to the live list,
+     * not a snapshot. Therefore any modification you make to the
+     * returned list will be present inside the Jakarta XML Binding object.
+     * This is why there is not a <CODE>set</CODE> method for the settelments property.
+     * 
+     * <p>
+     * For example, to add a new item, do as follows:
+     * <pre>
+     *    getSettelments().add(newItem);
+     * </pre>
+     * 
+     * 
+     * <p>
+     * Objects of the following type(s) are allowed in the list
+     * {@link PaymentCreateIOType.Settelments }
+     * 
+     * 
+     */
+    public List<PaymentCreateIOType.Settelments> getSettelments() {
+        if (settelments == null) {
+            settelments = new ArrayList<PaymentCreateIOType.Settelments>();
+        }
+        return this.settelments;
+    }
+
+    /**
+     * Gets the value of the compsummary property.
+     * 
+     * <p>
+     * This accessor method returns a reference to the live list,
+     * not a snapshot. Therefore any modification you make to the
+     * returned list will be present inside the Jakarta XML Binding object.
+     * This is why there is not a <CODE>set</CODE> method for the compsummary property.
+     * 
+     * <p>
+     * For example, to add a new item, do as follows:
+     * <pre>
+     *    getCompsummary().add(newItem);
+     * </pre>
+     * 
+     * 
+     * <p>
+     * Objects of the following type(s) are allowed in the list
+     * {@link PaymentCreateIOType.Compsummary }
+     * 
+     * 
+     */
+    public List<PaymentCreateIOType.Compsummary> getCompsummary() {
+        if (compsummary == null) {
+            compsummary = new ArrayList<PaymentCreateIOType.Compsummary>();
+        }
+        return this.compsummary;
+    }
+
+    /**
+     * Gets the value of the penalrates property.
+     * 
+     * <p>
+     * This accessor method returns a reference to the live list,
+     * not a snapshot. Therefore any modification you make to the
+     * returned list will be present inside the Jakarta XML Binding object.
+     * This is why there is not a <CODE>set</CODE> method for the penalrates property.
+     * 
+     * <p>
+     * For example, to add a new item, do as follows:
+     * <pre>
+     *    getPenalrates().add(newItem);
+     * </pre>
+     * 
+     * 
+     * <p>
+     * Objects of the following type(s) are allowed in the list
+     * {@link PaymentCreateIOType.Penalrates }
+     * 
+     * 
+     */
+    public List<PaymentCreateIOType.Penalrates> getPenalrates() {
+        if (penalrates == null) {
+            penalrates = new ArrayList<PaymentCreateIOType.Penalrates>();
+        }
+        return this.penalrates;
+    }
+
+    /**
+     * Gets the value of the chklist property.
+     * 
+     * <p>
+     * This accessor method returns a reference to the live list,
+     * not a snapshot. Therefore any modification you make to the
+     * returned list will be present inside the Jakarta XML Binding object.
+     * This is why there is not a <CODE>set</CODE> method for the chklist property.
+     * 
+     * <p>
+     * For example, to add a new item, do as follows:
+     * <pre>
+     *    getChklist().add(newItem);
+     * </pre>
+     * 
+     * 
+     * <p>
+     * Objects of the following type(s) are allowed in the list
+     * {@link PaymentCreateIOType.Chklist }
+     * 
+     * 
+     */
+    public List<PaymentCreateIOType.Chklist> getChklist() {
+        if (chklist == null) {
+            chklist = new ArrayList<PaymentCreateIOType.Chklist>();
+        }
+        return this.chklist;
+    }
+
+    /**
+     * Gets the value of the rmk property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link PaymentCreateIOType.Rmk }
+     *     
+     */
+    public PaymentCreateIOType.Rmk getRmk() {
+        return rmk;
+    }
+
+    /**
+     * Sets the value of the rmk property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link PaymentCreateIOType.Rmk }
+     *     
+     */
+    public void setRmk(PaymentCreateIOType.Rmk value) {
+        this.rmk = value;
+    }
+
+    /**
+     * Gets the value of the udfval property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link PaymentCreateIOType.Udfval }
+     *     
+     */
+    public PaymentCreateIOType.Udfval getUdfval() {
+        return udfval;
+    }
+
+    /**
+     * Sets the value of the udfval property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link PaymentCreateIOType.Udfval }
+     *     
+     */
+    public void setUdfval(PaymentCreateIOType.Udfval value) {
+        this.udfval = value;
+    }
+
+    /**
+     * Gets the value of the reverse property.
+     * 
+     * <p>
+     * This accessor method returns a reference to the live list,
+     * not a snapshot. Therefore any modification you make to the
+     * returned list will be present inside the Jakarta XML Binding object.
+     * This is why there is not a <CODE>set</CODE> method for the reverse property.
+     * 
+     * <p>
+     * For example, to add a new item, do as follows:
+     * <pre>
+     *    getReverse().add(newItem);
+     * </pre>
+     * 
+     * 
+     * <p>
+     * Objects of the following type(s) are allowed in the list
+     * {@link PaymentCreateIOType.Reverse }
+     * 
+     * 
+     */
+    public List<PaymentCreateIOType.Reverse> getReverse() {
+        if (reverse == null) {
+            reverse = new ArrayList<PaymentCreateIOType.Reverse>();
+        }
+        return this.reverse;
+    }
+
+    /**
+     * Gets the value of the total property.
+     * 
+     * <p>
+     * This accessor method returns a reference to the live list,
+     * not a snapshot. Therefore any modification you make to the
+     * returned list will be present inside the Jakarta XML Binding object.
+     * This is why there is not a <CODE>set</CODE> method for the total property.
+     * 
+     * <p>
+     * For example, to add a new item, do as follows:
+     * <pre>
+     *    getTotal().add(newItem);
+     * </pre>
+     * 
+     * 
+     * <p>
+     * Objects of the following type(s) are allowed in the list
+     * {@link PaymentCreateIOType.Total }
+     * 
+     * 
+     */
+    public List<PaymentCreateIOType.Total> getTotal() {
+        if (total == null) {
+            total = new ArrayList<PaymentCreateIOType.Total>();
+        }
+        return this.total;
+    }
+
+    /**
+     * Gets the value of the colLink property.
+     * 
+     * <p>
+     * This accessor method returns a reference to the live list,
+     * not a snapshot. Therefore any modification you make to the
+     * returned list will be present inside the Jakarta XML Binding object.
+     * This is why there is not a <CODE>set</CODE> method for the colLink property.
+     * 
+     * <p>
+     * For example, to add a new item, do as follows:
+     * <pre>
+     *    getColLink().add(newItem);
+     * </pre>
+     * 
+     * 
+     * <p>
+     * Objects of the following type(s) are allowed in the list
+     * {@link PaymentCreateIOType.ColLink }
+     * 
+     * 
+     */
+    public List<PaymentCreateIOType.ColLink> getColLink() {
+        if (colLink == null) {
+            colLink = new ArrayList<PaymentCreateIOType.ColLink>();
+        }
+        return this.colLink;
+    }
+
+    /**
+     * Gets the value of the clvwsAccountUdfDat property.
+     * 
+     * <p>
+     * This accessor method returns a reference to the live list,
+     * not a snapshot. Therefore any modification you make to the
+     * returned list will be present inside the Jakarta XML Binding object.
+     * This is why there is not a <CODE>set</CODE> method for the clvwsAccountUdfDat property.
+     * 
+     * <p>
+     * For example, to add a new item, do as follows:
+     * <pre>
+     *    getClvwsAccountUdfDat().add(newItem);
+     * </pre>
+     * 
+     * 
+     * <p>
+     * Objects of the following type(s) are allowed in the list
+     * {@link PaymentCreateIOType.ClvwsAccountUdfDat }
+     * 
+     * 
+     */
+    public List<PaymentCreateIOType.ClvwsAccountUdfDat> getClvwsAccountUdfDat() {
+        if (clvwsAccountUdfDat == null) {
+            clvwsAccountUdfDat = new ArrayList<PaymentCreateIOType.ClvwsAccountUdfDat>();
+        }
+        return this.clvwsAccountUdfDat;
+    }
+
+    /**
+     * Gets the value of the clvwsAccountUdfNum property.
+     * 
+     * <p>
+     * This accessor method returns a reference to the live list,
+     * not a snapshot. Therefore any modification you make to the
+     * returned list will be present inside the Jakarta XML Binding object.
+     * This is why there is not a <CODE>set</CODE> method for the clvwsAccountUdfNum property.
+     * 
+     * <p>
+     * For example, to add a new item, do as follows:
+     * <pre>
+     *    getClvwsAccountUdfNum().add(newItem);
+     * </pre>
+     * 
+     * 
+     * <p>
+     * Objects of the following type(s) are allowed in the list
+     * {@link PaymentCreateIOType.ClvwsAccountUdfNum }
+     * 
+     * 
+     */
+    public List<PaymentCreateIOType.ClvwsAccountUdfNum> getClvwsAccountUdfNum() {
+        if (clvwsAccountUdfNum == null) {
+            clvwsAccountUdfNum = new ArrayList<PaymentCreateIOType.ClvwsAccountUdfNum>();
+        }
+        return this.clvwsAccountUdfNum;
+    }
+
+    /**
+     * Gets the value of the clvwsAccountUdfChar property.
+     * 
+     * <p>
+     * This accessor method returns a reference to the live list,
+     * not a snapshot. Therefore any modification you make to the
+     * returned list will be present inside the Jakarta XML Binding object.
+     * This is why there is not a <CODE>set</CODE> method for the clvwsAccountUdfChar property.
+     * 
+     * <p>
+     * For example, to add a new item, do as follows:
+     * <pre>
+     *    getClvwsAccountUdfChar().add(newItem);
+     * </pre>
+     * 
+     * 
+     * <p>
+     * Objects of the following type(s) are allowed in the list
+     * {@link PaymentCreateIOType.ClvwsAccountUdfChar }
+     * 
+     * 
+     */
+    public List<PaymentCreateIOType.ClvwsAccountUdfChar> getClvwsAccountUdfChar() {
+        if (clvwsAccountUdfChar == null) {
+            clvwsAccountUdfChar = new ArrayList<PaymentCreateIOType.ClvwsAccountUdfChar>();
+        }
+        return this.clvwsAccountUdfChar;
+    }
+
+    /**
+     * Gets the value of the advices property.
+     * 
+     * <p>
+     * This accessor method returns a reference to the live list,
+     * not a snapshot. Therefore any modification you make to the
+     * returned list will be present inside the Jakarta XML Binding object.
+     * This is why there is not a <CODE>set</CODE> method for the advices property.
+     * 
+     * <p>
+     * For example, to add a new item, do as follows:
+     * <pre>
+     *    getAdvices().add(newItem);
+     * </pre>
+     * 
+     * 
+     * <p>
+     * Objects of the following type(s) are allowed in the list
+     * {@link PaymentCreateIOType.Advices }
+     * 
+     * 
+     */
+    public List<PaymentCreateIOType.Advices> getAdvices() {
+        if (advices == null) {
+            advices = new ArrayList<PaymentCreateIOType.Advices>();
+        }
+        return this.advices;
+    }
+
+    /**
+     * Gets the value of the swiftSettlement property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link PaymentCreateIOType.SwiftSettlement }
+     *     
+     */
+    public PaymentCreateIOType.SwiftSettlement getSwiftSettlement() {
+        return swiftSettlement;
+    }
+
+    /**
+     * Sets the value of the swiftSettlement property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link PaymentCreateIOType.SwiftSettlement }
+     *     
+     */
+    public void setSwiftSettlement(PaymentCreateIOType.SwiftSettlement value) {
+        this.swiftSettlement = value;
+    }
+
+    /**
+     * Gets the value of the suppress property.
+     * 
+     * <p>
+     * This accessor method returns a reference to the live list,
+     * not a snapshot. Therefore any modification you make to the
+     * returned list will be present inside the Jakarta XML Binding object.
+     * This is why there is not a <CODE>set</CODE> method for the suppress property.
+     * 
+     * <p>
+     * For example, to add a new item, do as follows:
+     * <pre>
+     *    getSuppress().add(newItem);
+     * </pre>
+     * 
+     * 
+     * <p>
+     * Objects of the following type(s) are allowed in the list
+     * {@link PaymentCreateIOType.Suppress }
+     * 
+     * 
+     */
+    public List<PaymentCreateIOType.Suppress> getSuppress() {
+        if (suppress == null) {
+            suppress = new ArrayList<PaymentCreateIOType.Suppress>();
+        }
+        return this.suppress;
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="MSG_TYPE" type="{http://www.w3.org/2001/XMLSchema}string"/&gt;
+     *         &lt;element name="SUPPRESS" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="PRIORITY" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "msgtype",
+        "suppress",
+        "priority"
+    })
+    public static class Advices {
+
+        @XmlElement(name = "MSG_TYPE", required = true)
+        protected String msgtype;
+        @XmlElement(name = "SUPPRESS")
+        protected String suppress;
+        @XmlElement(name = "PRIORITY")
+        protected BigDecimal priority;
+
+        /**
+         * Gets the value of the msgtype property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getMSGTYPE() {
+            return msgtype;
+        }
+
+        /**
+         * Sets the value of the msgtype property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setMSGTYPE(String value) {
+            this.msgtype = value;
+        }
+
+        /**
+         * Gets the value of the suppress property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSUPPRESS() {
+            return suppress;
+        }
+
+        /**
+         * Sets the value of the suppress property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSUPPRESS(String value) {
+            this.suppress = value;
+        }
+
+        /**
+         * Gets the value of the priority property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getPRIORITY() {
+            return priority;
+        }
+
+        /**
+         * Sets the value of the priority property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setPRIORITY(BigDecimal value) {
+            this.priority = value;
+        }
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="CHKED" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "chked"
+    })
+    public static class Chklist {
+
+        @XmlElement(name = "CHKED")
+        protected String chked;
+
+        /**
+         * Gets the value of the chked property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getCHKED() {
+            return chked;
+        }
+
+        /**
+         * Sets the value of the chked property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setCHKED(String value) {
+            this.chked = value;
+        }
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="FIELD_VALUE" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNAME" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "fieldvalue",
+        "fldname"
+    })
+    public static class ClvwsAccountUdfChar {
+
+        @XmlElement(name = "FIELD_VALUE")
+        protected String fieldvalue;
+        @XmlElement(name = "FLDNAME")
+        protected String fldname;
+
+        /**
+         * Gets the value of the fieldvalue property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFIELDVALUE() {
+            return fieldvalue;
+        }
+
+        /**
+         * Sets the value of the fieldvalue property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFIELDVALUE(String value) {
+            this.fieldvalue = value;
+        }
+
+        /**
+         * Gets the value of the fldname property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDNAME() {
+            return fldname;
+        }
+
+        /**
+         * Sets the value of the fldname property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDNAME(String value) {
+            this.fldname = value;
+        }
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="FIELD_VALUE" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNAME" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "fieldvalue",
+        "fldname"
+    })
+    public static class ClvwsAccountUdfDat {
+
+        @XmlElement(name = "FIELD_VALUE")
+        @XmlSchemaType(name = "date")
+        protected XMLGregorianCalendar fieldvalue;
+        @XmlElement(name = "FLDNAME")
+        protected String fldname;
+
+        /**
+         * Gets the value of the fieldvalue property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public XMLGregorianCalendar getFIELDVALUE() {
+            return fieldvalue;
+        }
+
+        /**
+         * Sets the value of the fieldvalue property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public void setFIELDVALUE(XMLGregorianCalendar value) {
+            this.fieldvalue = value;
+        }
+
+        /**
+         * Gets the value of the fldname property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDNAME() {
+            return fldname;
+        }
+
+        /**
+         * Sets the value of the fldname property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDNAME(String value) {
+            this.fldname = value;
+        }
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="FIELD_VALUE" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNAME" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "fieldvalue",
+        "fldname"
+    })
+    public static class ClvwsAccountUdfNum {
+
+        @XmlElement(name = "FIELD_VALUE")
+        protected BigDecimal fieldvalue;
+        @XmlElement(name = "FLDNAME")
+        protected String fldname;
+
+        /**
+         * Gets the value of the fieldvalue property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFIELDVALUE() {
+            return fieldvalue;
+        }
+
+        /**
+         * Sets the value of the fieldvalue property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFIELDVALUE(BigDecimal value) {
+            this.fieldvalue = value;
+        }
+
+        /**
+         * Gets the value of the fldname property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDNAME() {
+            return fldname;
+        }
+
+        /**
+         * Sets the value of the fldname property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDNAME(String value) {
+            this.fldname = value;
+        }
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="ACCOUNT_NUMBER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="BRANCH_CODE" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="REINSTATE_ORDER" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="AUTO_CLOSE_COLLATERAL1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="LIABILITY_NO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "accountnumber",
+        "branchcode",
+        "reinstateorder",
+        "autoclosecollateral1",
+        "liabilityno"
+    })
+    public static class ColLink {
+
+        @XmlElement(name = "ACCOUNT_NUMBER")
+        protected String accountnumber;
+        @XmlElement(name = "BRANCH_CODE")
+        protected String branchcode;
+        @XmlElement(name = "REINSTATE_ORDER")
+        protected BigDecimal reinstateorder;
+        @XmlElement(name = "AUTO_CLOSE_COLLATERAL1")
+        protected String autoclosecollateral1;
+        @XmlElement(name = "LIABILITY_NO")
+        protected String liabilityno;
+
+        /**
+         * Gets the value of the accountnumber property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getACCOUNTNUMBER() {
+            return accountnumber;
+        }
+
+        /**
+         * Sets the value of the accountnumber property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setACCOUNTNUMBER(String value) {
+            this.accountnumber = value;
+        }
+
+        /**
+         * Gets the value of the branchcode property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getBRANCHCODE() {
+            return branchcode;
+        }
+
+        /**
+         * Sets the value of the branchcode property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setBRANCHCODE(String value) {
+            this.branchcode = value;
+        }
+
+        /**
+         * Gets the value of the reinstateorder property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getREINSTATEORDER() {
+            return reinstateorder;
+        }
+
+        /**
+         * Sets the value of the reinstateorder property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setREINSTATEORDER(BigDecimal value) {
+            this.reinstateorder = value;
+        }
+
+        /**
+         * Gets the value of the autoclosecollateral1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getAUTOCLOSECOLLATERAL1() {
+            return autoclosecollateral1;
+        }
+
+        /**
+         * Sets the value of the autoclosecollateral1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setAUTOCLOSECOLLATERAL1(String value) {
+            this.autoclosecollateral1 = value;
+        }
+
+        /**
+         * Gets the value of the liabilityno property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getLIABILITYNO() {
+            return liabilityno;
+        }
+
+        /**
+         * Sets the value of the liabilityno property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setLIABILITYNO(String value) {
+            this.liabilityno = value;
+        }
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="AMTWVD" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="AMTCAP" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="AMTPAID" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "amtwvd",
+        "amtcap",
+        "amtpaid"
+    })
+    public static class Compsummary {
+
+        @XmlElement(name = "AMTWVD")
+        protected BigDecimal amtwvd;
+        @XmlElement(name = "AMTCAP")
+        protected BigDecimal amtcap;
+        @XmlElement(name = "AMTPAID")
+        protected BigDecimal amtpaid;
+
+        /**
+         * Gets the value of the amtwvd property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getAMTWVD() {
+            return amtwvd;
+        }
+
+        /**
+         * Sets the value of the amtwvd property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setAMTWVD(BigDecimal value) {
+            this.amtwvd = value;
+        }
+
+        /**
+         * Gets the value of the amtcap property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getAMTCAP() {
+            return amtcap;
+        }
+
+        /**
+         * Sets the value of the amtcap property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setAMTCAP(BigDecimal value) {
+            this.amtcap = value;
+        }
+
+        /**
+         * Gets the value of the amtpaid property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getAMTPAID() {
+            return amtpaid;
+        }
+
+        /**
+         * Sets the value of the amtpaid property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setAMTPAID(BigDecimal value) {
+            this.amtpaid = value;
+        }
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="EFFDT" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+     *         &lt;element name="UDEVAL" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "effdt",
+        "udeval"
+    })
+    public static class Penalrates {
+
+        @XmlElement(name = "EFFDT")
+        @XmlSchemaType(name = "date")
+        protected XMLGregorianCalendar effdt;
+        @XmlElement(name = "UDEVAL")
+        protected BigDecimal udeval;
+
+        /**
+         * Gets the value of the effdt property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public XMLGregorianCalendar getEFFDT() {
+            return effdt;
+        }
+
+        /**
+         * Sets the value of the effdt property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public void setEFFDT(XMLGregorianCalendar value) {
+            this.effdt = value;
+        }
+
+        /**
+         * Gets the value of the udeval property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getUDEVAL() {
+            return udeval;
+        }
+
+        /**
+         * Sets the value of the udeval property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setUDEVAL(BigDecimal value) {
+            this.udeval = value;
+        }
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="RVRSD" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "rvrsd"
+    })
+    public static class Reverse {
+
+        @XmlElement(name = "RVRSD")
+        protected String rvrsd;
+
+        /**
+         * Gets the value of the rvrsd property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRVRSD() {
+            return rvrsd;
+        }
+
+        /**
+         * Sets the value of the rvrsd property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRVRSD(String value) {
+            this.rvrsd = value;
+        }
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="RMK1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RMK2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RMK3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RMK4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RMK5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RMK6" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RMK7" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RMK8" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RMK9" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RMK10" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "rmk1",
+        "rmk2",
+        "rmk3",
+        "rmk4",
+        "rmk5",
+        "rmk6",
+        "rmk7",
+        "rmk8",
+        "rmk9",
+        "rmk10"
+    })
+    public static class Rmk {
+
+        @XmlElement(name = "RMK1")
+        protected String rmk1;
+        @XmlElement(name = "RMK2")
+        protected String rmk2;
+        @XmlElement(name = "RMK3")
+        protected String rmk3;
+        @XmlElement(name = "RMK4")
+        protected String rmk4;
+        @XmlElement(name = "RMK5")
+        protected String rmk5;
+        @XmlElement(name = "RMK6")
+        protected String rmk6;
+        @XmlElement(name = "RMK7")
+        protected String rmk7;
+        @XmlElement(name = "RMK8")
+        protected String rmk8;
+        @XmlElement(name = "RMK9")
+        protected String rmk9;
+        @XmlElement(name = "RMK10")
+        protected String rmk10;
+
+        /**
+         * Gets the value of the rmk1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRMK1() {
+            return rmk1;
+        }
+
+        /**
+         * Sets the value of the rmk1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRMK1(String value) {
+            this.rmk1 = value;
+        }
+
+        /**
+         * Gets the value of the rmk2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRMK2() {
+            return rmk2;
+        }
+
+        /**
+         * Sets the value of the rmk2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRMK2(String value) {
+            this.rmk2 = value;
+        }
+
+        /**
+         * Gets the value of the rmk3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRMK3() {
+            return rmk3;
+        }
+
+        /**
+         * Sets the value of the rmk3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRMK3(String value) {
+            this.rmk3 = value;
+        }
+
+        /**
+         * Gets the value of the rmk4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRMK4() {
+            return rmk4;
+        }
+
+        /**
+         * Sets the value of the rmk4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRMK4(String value) {
+            this.rmk4 = value;
+        }
+
+        /**
+         * Gets the value of the rmk5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRMK5() {
+            return rmk5;
+        }
+
+        /**
+         * Sets the value of the rmk5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRMK5(String value) {
+            this.rmk5 = value;
+        }
+
+        /**
+         * Gets the value of the rmk6 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRMK6() {
+            return rmk6;
+        }
+
+        /**
+         * Sets the value of the rmk6 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRMK6(String value) {
+            this.rmk6 = value;
+        }
+
+        /**
+         * Gets the value of the rmk7 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRMK7() {
+            return rmk7;
+        }
+
+        /**
+         * Sets the value of the rmk7 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRMK7(String value) {
+            this.rmk7 = value;
+        }
+
+        /**
+         * Gets the value of the rmk8 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRMK8() {
+            return rmk8;
+        }
+
+        /**
+         * Sets the value of the rmk8 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRMK8(String value) {
+            this.rmk8 = value;
+        }
+
+        /**
+         * Gets the value of the rmk9 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRMK9() {
+            return rmk9;
+        }
+
+        /**
+         * Sets the value of the rmk9 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRMK9(String value) {
+            this.rmk9 = value;
+        }
+
+        /**
+         * Gets the value of the rmk10 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRMK10() {
+            return rmk10;
+        }
+
+        /**
+         * Sets the value of the rmk10 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRMK10(String value) {
+            this.rmk10 = value;
+        }
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="RVRSD" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="STLMOD" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="STLCCY" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="STLAMT" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="LONCCYEQV" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="EXRATE" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="STLBRN" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="STLPRD" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="INSTNO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ENDPNT" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="CRDNO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="EXTRACCNO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="EXTRACCNAME" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="CLGBKCR" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="CLRBRN" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="SECTORCD" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ROUTNO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="NEGOTIATEDRATE" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="NEGOTIATIONREFNO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="REM_ACC_NO" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="STLACC" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="Compstld" maxOccurs="unbounded" minOccurs="0"&gt;
+     *           &lt;complexType&gt;
+     *             &lt;complexContent&gt;
+     *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *                 &lt;sequence&gt;
+     *                   &lt;element name="COMPNAME" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *                   &lt;element name="COMOCCYEQV" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *                 &lt;/sequence&gt;
+     *               &lt;/restriction&gt;
+     *             &lt;/complexContent&gt;
+     *           &lt;/complexType&gt;
+     *         &lt;/element&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "rvrsd",
+        "stlmod",
+        "stlccy",
+        "stlamt",
+        "lonccyeqv",
+        "exrate",
+        "stlbrn",
+        "stlprd",
+        "instno",
+        "endpnt",
+        "crdno",
+        "extraccno",
+        "extraccname",
+        "clgbkcr",
+        "clrbrn",
+        "sectorcd",
+        "routno",
+        "negotiatedrate",
+        "negotiationrefno",
+        "remaccno",
+        "stlacc",
+        "compstld"
+    })
+    public static class Settelments {
+
+        @XmlElement(name = "RVRSD")
+        protected String rvrsd;
+        @XmlElement(name = "STLMOD")
+        protected String stlmod;
+        @XmlElement(name = "STLCCY")
+        protected String stlccy;
+        @XmlElement(name = "STLAMT")
+        protected BigDecimal stlamt;
+        @XmlElement(name = "LONCCYEQV")
+        protected BigDecimal lonccyeqv;
+        @XmlElement(name = "EXRATE")
+        protected BigDecimal exrate;
+        @XmlElement(name = "STLBRN")
+        protected String stlbrn;
+        @XmlElement(name = "STLPRD")
+        protected String stlprd;
+        @XmlElement(name = "INSTNO")
+        protected String instno;
+        @XmlElement(name = "ENDPNT")
+        protected String endpnt;
+        @XmlElement(name = "CRDNO")
+        protected String crdno;
+        @XmlElement(name = "EXTRACCNO")
+        protected String extraccno;
+        @XmlElement(name = "EXTRACCNAME")
+        protected String extraccname;
+        @XmlElement(name = "CLGBKCR")
+        protected String clgbkcr;
+        @XmlElement(name = "CLRBRN")
+        protected String clrbrn;
+        @XmlElement(name = "SECTORCD")
+        protected String sectorcd;
+        @XmlElement(name = "ROUTNO")
+        protected String routno;
+        @XmlElement(name = "NEGOTIATEDRATE")
+        protected BigDecimal negotiatedrate;
+        @XmlElement(name = "NEGOTIATIONREFNO")
+        protected String negotiationrefno;
+        @XmlElement(name = "REM_ACC_NO")
+        protected String remaccno;
+        @XmlElement(name = "STLACC")
+        protected String stlacc;
+        @XmlElement(name = "Compstld")
+        protected List<PaymentCreateIOType.Settelments.Compstld> compstld;
+
+        /**
+         * Gets the value of the rvrsd property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRVRSD() {
+            return rvrsd;
+        }
+
+        /**
+         * Sets the value of the rvrsd property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRVRSD(String value) {
+            this.rvrsd = value;
+        }
+
+        /**
+         * Gets the value of the stlmod property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSTLMOD() {
+            return stlmod;
+        }
+
+        /**
+         * Sets the value of the stlmod property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSTLMOD(String value) {
+            this.stlmod = value;
+        }
+
+        /**
+         * Gets the value of the stlccy property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSTLCCY() {
+            return stlccy;
+        }
+
+        /**
+         * Sets the value of the stlccy property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSTLCCY(String value) {
+            this.stlccy = value;
+        }
+
+        /**
+         * Gets the value of the stlamt property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getSTLAMT() {
+            return stlamt;
+        }
+
+        /**
+         * Sets the value of the stlamt property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setSTLAMT(BigDecimal value) {
+            this.stlamt = value;
+        }
+
+        /**
+         * Gets the value of the lonccyeqv property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getLONCCYEQV() {
+            return lonccyeqv;
+        }
+
+        /**
+         * Sets the value of the lonccyeqv property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setLONCCYEQV(BigDecimal value) {
+            this.lonccyeqv = value;
+        }
+
+        /**
+         * Gets the value of the exrate property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getEXRATE() {
+            return exrate;
+        }
+
+        /**
+         * Sets the value of the exrate property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setEXRATE(BigDecimal value) {
+            this.exrate = value;
+        }
+
+        /**
+         * Gets the value of the stlbrn property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSTLBRN() {
+            return stlbrn;
+        }
+
+        /**
+         * Sets the value of the stlbrn property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSTLBRN(String value) {
+            this.stlbrn = value;
+        }
+
+        /**
+         * Gets the value of the stlprd property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSTLPRD() {
+            return stlprd;
+        }
+
+        /**
+         * Sets the value of the stlprd property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSTLPRD(String value) {
+            this.stlprd = value;
+        }
+
+        /**
+         * Gets the value of the instno property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getINSTNO() {
+            return instno;
+        }
+
+        /**
+         * Sets the value of the instno property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setINSTNO(String value) {
+            this.instno = value;
+        }
+
+        /**
+         * Gets the value of the endpnt property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getENDPNT() {
+            return endpnt;
+        }
+
+        /**
+         * Sets the value of the endpnt property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setENDPNT(String value) {
+            this.endpnt = value;
+        }
+
+        /**
+         * Gets the value of the crdno property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getCRDNO() {
+            return crdno;
+        }
+
+        /**
+         * Sets the value of the crdno property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setCRDNO(String value) {
+            this.crdno = value;
+        }
+
+        /**
+         * Gets the value of the extraccno property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getEXTRACCNO() {
+            return extraccno;
+        }
+
+        /**
+         * Sets the value of the extraccno property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setEXTRACCNO(String value) {
+            this.extraccno = value;
+        }
+
+        /**
+         * Gets the value of the extraccname property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getEXTRACCNAME() {
+            return extraccname;
+        }
+
+        /**
+         * Sets the value of the extraccname property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setEXTRACCNAME(String value) {
+            this.extraccname = value;
+        }
+
+        /**
+         * Gets the value of the clgbkcr property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getCLGBKCR() {
+            return clgbkcr;
+        }
+
+        /**
+         * Sets the value of the clgbkcr property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setCLGBKCR(String value) {
+            this.clgbkcr = value;
+        }
+
+        /**
+         * Gets the value of the clrbrn property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getCLRBRN() {
+            return clrbrn;
+        }
+
+        /**
+         * Sets the value of the clrbrn property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setCLRBRN(String value) {
+            this.clrbrn = value;
+        }
+
+        /**
+         * Gets the value of the sectorcd property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSECTORCD() {
+            return sectorcd;
+        }
+
+        /**
+         * Sets the value of the sectorcd property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSECTORCD(String value) {
+            this.sectorcd = value;
+        }
+
+        /**
+         * Gets the value of the routno property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getROUTNO() {
+            return routno;
+        }
+
+        /**
+         * Sets the value of the routno property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setROUTNO(String value) {
+            this.routno = value;
+        }
+
+        /**
+         * Gets the value of the negotiatedrate property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getNEGOTIATEDRATE() {
+            return negotiatedrate;
+        }
+
+        /**
+         * Sets the value of the negotiatedrate property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setNEGOTIATEDRATE(BigDecimal value) {
+            this.negotiatedrate = value;
+        }
+
+        /**
+         * Gets the value of the negotiationrefno property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getNEGOTIATIONREFNO() {
+            return negotiationrefno;
+        }
+
+        /**
+         * Sets the value of the negotiationrefno property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setNEGOTIATIONREFNO(String value) {
+            this.negotiationrefno = value;
+        }
+
+        /**
+         * Gets the value of the remaccno property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getREMACCNO() {
+            return remaccno;
+        }
+
+        /**
+         * Sets the value of the remaccno property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setREMACCNO(String value) {
+            this.remaccno = value;
+        }
+
+        /**
+         * Gets the value of the stlacc property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSTLACC() {
+            return stlacc;
+        }
+
+        /**
+         * Sets the value of the stlacc property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSTLACC(String value) {
+            this.stlacc = value;
+        }
+
+        /**
+         * Gets the value of the compstld property.
+         * 
+         * <p>
+         * This accessor method returns a reference to the live list,
+         * not a snapshot. Therefore any modification you make to the
+         * returned list will be present inside the Jakarta XML Binding object.
+         * This is why there is not a <CODE>set</CODE> method for the compstld property.
+         * 
+         * <p>
+         * For example, to add a new item, do as follows:
+         * <pre>
+         *    getCompstld().add(newItem);
+         * </pre>
+         * 
+         * 
+         * <p>
+         * Objects of the following type(s) are allowed in the list
+         * {@link PaymentCreateIOType.Settelments.Compstld }
+         * 
+         * 
+         */
+        public List<PaymentCreateIOType.Settelments.Compstld> getCompstld() {
+            if (compstld == null) {
+                compstld = new ArrayList<PaymentCreateIOType.Settelments.Compstld>();
+            }
+            return this.compstld;
+        }
+
+
+        /**
+         * <p>Java class for anonymous complex type.
+         * 
+         * <p>The following schema fragment specifies the expected content contained within this class.
+         * 
+         * <pre>
+         * &lt;complexType&gt;
+         *   &lt;complexContent&gt;
+         *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+         *       &lt;sequence&gt;
+         *         &lt;element name="COMPNAME" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+         *         &lt;element name="COMOCCYEQV" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+         *       &lt;/sequence&gt;
+         *     &lt;/restriction&gt;
+         *   &lt;/complexContent&gt;
+         * &lt;/complexType&gt;
+         * </pre>
+         * 
+         * 
+         */
+        @XmlAccessorType(XmlAccessType.FIELD)
+        @XmlType(name = "", propOrder = {
+            "compname",
+            "comoccyeqv"
+        })
+        public static class Compstld {
+
+            @XmlElement(name = "COMPNAME")
+            protected String compname;
+            @XmlElement(name = "COMOCCYEQV")
+            protected BigDecimal comoccyeqv;
+
+            /**
+             * Gets the value of the compname property.
+             * 
+             * @return
+             *     possible object is
+             *     {@link String }
+             *     
+             */
+            public String getCOMPNAME() {
+                return compname;
+            }
+
+            /**
+             * Sets the value of the compname property.
+             * 
+             * @param value
+             *     allowed object is
+             *     {@link String }
+             *     
+             */
+            public void setCOMPNAME(String value) {
+                this.compname = value;
+            }
+
+            /**
+             * Gets the value of the comoccyeqv property.
+             * 
+             * @return
+             *     possible object is
+             *     {@link BigDecimal }
+             *     
+             */
+            public BigDecimal getCOMOCCYEQV() {
+                return comoccyeqv;
+            }
+
+            /**
+             * Sets the value of the comoccyeqv property.
+             * 
+             * @param value
+             *     allowed object is
+             *     {@link BigDecimal }
+             *     
+             */
+            public void setCOMOCCYEQV(BigDecimal value) {
+                this.comoccyeqv = value;
+            }
+
+        }
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "")
+    public static class Suppress {
+
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="TRANSFER_TYPE" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="COVER_REQUIRED" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="OUR_CORRESPONDENT" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RECEIVER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="INT_REIM_INST1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="INT_REIM_INST2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="INT_REIM_INST3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="INT_REIM_INST4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RCVR_CORRESP1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RCVR_CORRESP2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RCVR_CORRESP3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RCVR_CORRESP4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="INTERMEDIARY1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="INTERMEDIARY2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="INTERMEDIARY3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="INTERMEDIARY4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ACC_WITH_INSTN1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ACC_WITH_INSTN2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ACC_WITH_INSTN3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ACC_WITH_INSTN4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="PAYMENT_DETAILS1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="PAYMENT_DETAILS2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="PAYMENT_DETAILS3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="PAYMENT_DETAILS4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="SNDR_TO_RCVR_INFO1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="SNDR_TO_RCVR_INFO2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="SNDR_TO_RCVR_INFO3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="SNDR_TO_RCVR_INFO4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="SNDR_TO_RCVR_INFO5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="SNDR_TO_RCVR_INFO6" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ORDERING_INSTITUTION1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ORDERING_INSTITUTION2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ORDERING_INSTITUTION3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ORDERING_INSTITUTION4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ORDERING_CUSTOMER1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ORDERING_CUSTOMER2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ORDERING_CUSTOMER3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ORDERING_CUSTOMER4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="BENEF_INSTITUTION1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="BENEF_INSTITUTION2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="BENEF_INSTITUTION3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="BENEF_INSTITUTION4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ULT_BENEFICIARY1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ULT_BENEFICIARY2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ULT_BENEFICIARY3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ULT_BENEFICIARY4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ACC_WITH_INSTN5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="BENEF_INSTITUTION5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="INTERMEDIARY5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="INT_REIM_INST5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ORDERING_CUSTOMER5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ORDERING_INSTITUTION5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="RCVR_CORRESP5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="ULT_BENEFICIARY5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="BENEF_INST1_FOR_COVER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="BENEF_INST2_FOR_COVER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="BENEF_INST3_FOR_COVER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="BENEF_INST4_FOR_COVER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="BENEF_INST5_FOR_COVER" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="CHARGES_DETAILS" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="REGREP1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="REGREP2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="REGREP3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "transfertype",
+        "coverrequired",
+        "ourcorrespondent",
+        "receiver",
+        "intreiminst1",
+        "intreiminst2",
+        "intreiminst3",
+        "intreiminst4",
+        "rcvrcorresp1",
+        "rcvrcorresp2",
+        "rcvrcorresp3",
+        "rcvrcorresp4",
+        "intermediary1",
+        "intermediary2",
+        "intermediary3",
+        "intermediary4",
+        "accwithinstn1",
+        "accwithinstn2",
+        "accwithinstn3",
+        "accwithinstn4",
+        "paymentdetails1",
+        "paymentdetails2",
+        "paymentdetails3",
+        "paymentdetails4",
+        "sndrtorcvrinfo1",
+        "sndrtorcvrinfo2",
+        "sndrtorcvrinfo3",
+        "sndrtorcvrinfo4",
+        "sndrtorcvrinfo5",
+        "sndrtorcvrinfo6",
+        "orderinginstitution1",
+        "orderinginstitution2",
+        "orderinginstitution3",
+        "orderinginstitution4",
+        "orderingcustomer1",
+        "orderingcustomer2",
+        "orderingcustomer3",
+        "orderingcustomer4",
+        "benefinstitution1",
+        "benefinstitution2",
+        "benefinstitution3",
+        "benefinstitution4",
+        "ultbeneficiary1",
+        "ultbeneficiary2",
+        "ultbeneficiary3",
+        "ultbeneficiary4",
+        "accwithinstn5",
+        "benefinstitution5",
+        "intermediary5",
+        "intreiminst5",
+        "orderingcustomer5",
+        "orderinginstitution5",
+        "rcvrcorresp5",
+        "ultbeneficiary5",
+        "benefinst1FORCOVER",
+        "benefinst2FORCOVER",
+        "benefinst3FORCOVER",
+        "benefinst4FORCOVER",
+        "benefinst5FORCOVER",
+        "chargesdetails",
+        "regrep1",
+        "regrep2",
+        "regrep3"
+    })
+    public static class SwiftSettlement {
+
+        @XmlElement(name = "TRANSFER_TYPE")
+        protected String transfertype;
+        @XmlElement(name = "COVER_REQUIRED")
+        protected String coverrequired;
+        @XmlElement(name = "OUR_CORRESPONDENT")
+        protected String ourcorrespondent;
+        @XmlElement(name = "RECEIVER")
+        protected String receiver;
+        @XmlElement(name = "INT_REIM_INST1")
+        protected String intreiminst1;
+        @XmlElement(name = "INT_REIM_INST2")
+        protected String intreiminst2;
+        @XmlElement(name = "INT_REIM_INST3")
+        protected String intreiminst3;
+        @XmlElement(name = "INT_REIM_INST4")
+        protected String intreiminst4;
+        @XmlElement(name = "RCVR_CORRESP1")
+        protected String rcvrcorresp1;
+        @XmlElement(name = "RCVR_CORRESP2")
+        protected String rcvrcorresp2;
+        @XmlElement(name = "RCVR_CORRESP3")
+        protected String rcvrcorresp3;
+        @XmlElement(name = "RCVR_CORRESP4")
+        protected String rcvrcorresp4;
+        @XmlElement(name = "INTERMEDIARY1")
+        protected String intermediary1;
+        @XmlElement(name = "INTERMEDIARY2")
+        protected String intermediary2;
+        @XmlElement(name = "INTERMEDIARY3")
+        protected String intermediary3;
+        @XmlElement(name = "INTERMEDIARY4")
+        protected String intermediary4;
+        @XmlElement(name = "ACC_WITH_INSTN1")
+        protected String accwithinstn1;
+        @XmlElement(name = "ACC_WITH_INSTN2")
+        protected String accwithinstn2;
+        @XmlElement(name = "ACC_WITH_INSTN3")
+        protected String accwithinstn3;
+        @XmlElement(name = "ACC_WITH_INSTN4")
+        protected String accwithinstn4;
+        @XmlElement(name = "PAYMENT_DETAILS1")
+        protected String paymentdetails1;
+        @XmlElement(name = "PAYMENT_DETAILS2")
+        protected String paymentdetails2;
+        @XmlElement(name = "PAYMENT_DETAILS3")
+        protected String paymentdetails3;
+        @XmlElement(name = "PAYMENT_DETAILS4")
+        protected String paymentdetails4;
+        @XmlElement(name = "SNDR_TO_RCVR_INFO1")
+        protected String sndrtorcvrinfo1;
+        @XmlElement(name = "SNDR_TO_RCVR_INFO2")
+        protected String sndrtorcvrinfo2;
+        @XmlElement(name = "SNDR_TO_RCVR_INFO3")
+        protected String sndrtorcvrinfo3;
+        @XmlElement(name = "SNDR_TO_RCVR_INFO4")
+        protected String sndrtorcvrinfo4;
+        @XmlElement(name = "SNDR_TO_RCVR_INFO5")
+        protected String sndrtorcvrinfo5;
+        @XmlElement(name = "SNDR_TO_RCVR_INFO6")
+        protected String sndrtorcvrinfo6;
+        @XmlElement(name = "ORDERING_INSTITUTION1")
+        protected String orderinginstitution1;
+        @XmlElement(name = "ORDERING_INSTITUTION2")
+        protected String orderinginstitution2;
+        @XmlElement(name = "ORDERING_INSTITUTION3")
+        protected String orderinginstitution3;
+        @XmlElement(name = "ORDERING_INSTITUTION4")
+        protected String orderinginstitution4;
+        @XmlElement(name = "ORDERING_CUSTOMER1")
+        protected String orderingcustomer1;
+        @XmlElement(name = "ORDERING_CUSTOMER2")
+        protected String orderingcustomer2;
+        @XmlElement(name = "ORDERING_CUSTOMER3")
+        protected String orderingcustomer3;
+        @XmlElement(name = "ORDERING_CUSTOMER4")
+        protected String orderingcustomer4;
+        @XmlElement(name = "BENEF_INSTITUTION1")
+        protected String benefinstitution1;
+        @XmlElement(name = "BENEF_INSTITUTION2")
+        protected String benefinstitution2;
+        @XmlElement(name = "BENEF_INSTITUTION3")
+        protected String benefinstitution3;
+        @XmlElement(name = "BENEF_INSTITUTION4")
+        protected String benefinstitution4;
+        @XmlElement(name = "ULT_BENEFICIARY1")
+        protected String ultbeneficiary1;
+        @XmlElement(name = "ULT_BENEFICIARY2")
+        protected String ultbeneficiary2;
+        @XmlElement(name = "ULT_BENEFICIARY3")
+        protected String ultbeneficiary3;
+        @XmlElement(name = "ULT_BENEFICIARY4")
+        protected String ultbeneficiary4;
+        @XmlElement(name = "ACC_WITH_INSTN5")
+        protected String accwithinstn5;
+        @XmlElement(name = "BENEF_INSTITUTION5")
+        protected String benefinstitution5;
+        @XmlElement(name = "INTERMEDIARY5")
+        protected String intermediary5;
+        @XmlElement(name = "INT_REIM_INST5")
+        protected String intreiminst5;
+        @XmlElement(name = "ORDERING_CUSTOMER5")
+        protected String orderingcustomer5;
+        @XmlElement(name = "ORDERING_INSTITUTION5")
+        protected String orderinginstitution5;
+        @XmlElement(name = "RCVR_CORRESP5")
+        protected String rcvrcorresp5;
+        @XmlElement(name = "ULT_BENEFICIARY5")
+        protected String ultbeneficiary5;
+        @XmlElement(name = "BENEF_INST1_FOR_COVER")
+        protected String benefinst1FORCOVER;
+        @XmlElement(name = "BENEF_INST2_FOR_COVER")
+        protected String benefinst2FORCOVER;
+        @XmlElement(name = "BENEF_INST3_FOR_COVER")
+        protected String benefinst3FORCOVER;
+        @XmlElement(name = "BENEF_INST4_FOR_COVER")
+        protected String benefinst4FORCOVER;
+        @XmlElement(name = "BENEF_INST5_FOR_COVER")
+        protected String benefinst5FORCOVER;
+        @XmlElement(name = "CHARGES_DETAILS")
+        protected String chargesdetails;
+        @XmlElement(name = "REGREP1")
+        protected String regrep1;
+        @XmlElement(name = "REGREP2")
+        protected String regrep2;
+        @XmlElement(name = "REGREP3")
+        protected String regrep3;
+
+        /**
+         * Gets the value of the transfertype property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getTRANSFERTYPE() {
+            return transfertype;
+        }
+
+        /**
+         * Sets the value of the transfertype property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setTRANSFERTYPE(String value) {
+            this.transfertype = value;
+        }
+
+        /**
+         * Gets the value of the coverrequired property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getCOVERREQUIRED() {
+            return coverrequired;
+        }
+
+        /**
+         * Sets the value of the coverrequired property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setCOVERREQUIRED(String value) {
+            this.coverrequired = value;
+        }
+
+        /**
+         * Gets the value of the ourcorrespondent property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getOURCORRESPONDENT() {
+            return ourcorrespondent;
+        }
+
+        /**
+         * Sets the value of the ourcorrespondent property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setOURCORRESPONDENT(String value) {
+            this.ourcorrespondent = value;
+        }
+
+        /**
+         * Gets the value of the receiver property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRECEIVER() {
+            return receiver;
+        }
+
+        /**
+         * Sets the value of the receiver property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRECEIVER(String value) {
+            this.receiver = value;
+        }
+
+        /**
+         * Gets the value of the intreiminst1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getINTREIMINST1() {
+            return intreiminst1;
+        }
+
+        /**
+         * Sets the value of the intreiminst1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setINTREIMINST1(String value) {
+            this.intreiminst1 = value;
+        }
+
+        /**
+         * Gets the value of the intreiminst2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getINTREIMINST2() {
+            return intreiminst2;
+        }
+
+        /**
+         * Sets the value of the intreiminst2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setINTREIMINST2(String value) {
+            this.intreiminst2 = value;
+        }
+
+        /**
+         * Gets the value of the intreiminst3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getINTREIMINST3() {
+            return intreiminst3;
+        }
+
+        /**
+         * Sets the value of the intreiminst3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setINTREIMINST3(String value) {
+            this.intreiminst3 = value;
+        }
+
+        /**
+         * Gets the value of the intreiminst4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getINTREIMINST4() {
+            return intreiminst4;
+        }
+
+        /**
+         * Sets the value of the intreiminst4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setINTREIMINST4(String value) {
+            this.intreiminst4 = value;
+        }
+
+        /**
+         * Gets the value of the rcvrcorresp1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRCVRCORRESP1() {
+            return rcvrcorresp1;
+        }
+
+        /**
+         * Sets the value of the rcvrcorresp1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRCVRCORRESP1(String value) {
+            this.rcvrcorresp1 = value;
+        }
+
+        /**
+         * Gets the value of the rcvrcorresp2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRCVRCORRESP2() {
+            return rcvrcorresp2;
+        }
+
+        /**
+         * Sets the value of the rcvrcorresp2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRCVRCORRESP2(String value) {
+            this.rcvrcorresp2 = value;
+        }
+
+        /**
+         * Gets the value of the rcvrcorresp3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRCVRCORRESP3() {
+            return rcvrcorresp3;
+        }
+
+        /**
+         * Sets the value of the rcvrcorresp3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRCVRCORRESP3(String value) {
+            this.rcvrcorresp3 = value;
+        }
+
+        /**
+         * Gets the value of the rcvrcorresp4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRCVRCORRESP4() {
+            return rcvrcorresp4;
+        }
+
+        /**
+         * Sets the value of the rcvrcorresp4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRCVRCORRESP4(String value) {
+            this.rcvrcorresp4 = value;
+        }
+
+        /**
+         * Gets the value of the intermediary1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getINTERMEDIARY1() {
+            return intermediary1;
+        }
+
+        /**
+         * Sets the value of the intermediary1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setINTERMEDIARY1(String value) {
+            this.intermediary1 = value;
+        }
+
+        /**
+         * Gets the value of the intermediary2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getINTERMEDIARY2() {
+            return intermediary2;
+        }
+
+        /**
+         * Sets the value of the intermediary2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setINTERMEDIARY2(String value) {
+            this.intermediary2 = value;
+        }
+
+        /**
+         * Gets the value of the intermediary3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getINTERMEDIARY3() {
+            return intermediary3;
+        }
+
+        /**
+         * Sets the value of the intermediary3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setINTERMEDIARY3(String value) {
+            this.intermediary3 = value;
+        }
+
+        /**
+         * Gets the value of the intermediary4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getINTERMEDIARY4() {
+            return intermediary4;
+        }
+
+        /**
+         * Sets the value of the intermediary4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setINTERMEDIARY4(String value) {
+            this.intermediary4 = value;
+        }
+
+        /**
+         * Gets the value of the accwithinstn1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getACCWITHINSTN1() {
+            return accwithinstn1;
+        }
+
+        /**
+         * Sets the value of the accwithinstn1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setACCWITHINSTN1(String value) {
+            this.accwithinstn1 = value;
+        }
+
+        /**
+         * Gets the value of the accwithinstn2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getACCWITHINSTN2() {
+            return accwithinstn2;
+        }
+
+        /**
+         * Sets the value of the accwithinstn2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setACCWITHINSTN2(String value) {
+            this.accwithinstn2 = value;
+        }
+
+        /**
+         * Gets the value of the accwithinstn3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getACCWITHINSTN3() {
+            return accwithinstn3;
+        }
+
+        /**
+         * Sets the value of the accwithinstn3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setACCWITHINSTN3(String value) {
+            this.accwithinstn3 = value;
+        }
+
+        /**
+         * Gets the value of the accwithinstn4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getACCWITHINSTN4() {
+            return accwithinstn4;
+        }
+
+        /**
+         * Sets the value of the accwithinstn4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setACCWITHINSTN4(String value) {
+            this.accwithinstn4 = value;
+        }
+
+        /**
+         * Gets the value of the paymentdetails1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getPAYMENTDETAILS1() {
+            return paymentdetails1;
+        }
+
+        /**
+         * Sets the value of the paymentdetails1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setPAYMENTDETAILS1(String value) {
+            this.paymentdetails1 = value;
+        }
+
+        /**
+         * Gets the value of the paymentdetails2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getPAYMENTDETAILS2() {
+            return paymentdetails2;
+        }
+
+        /**
+         * Sets the value of the paymentdetails2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setPAYMENTDETAILS2(String value) {
+            this.paymentdetails2 = value;
+        }
+
+        /**
+         * Gets the value of the paymentdetails3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getPAYMENTDETAILS3() {
+            return paymentdetails3;
+        }
+
+        /**
+         * Sets the value of the paymentdetails3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setPAYMENTDETAILS3(String value) {
+            this.paymentdetails3 = value;
+        }
+
+        /**
+         * Gets the value of the paymentdetails4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getPAYMENTDETAILS4() {
+            return paymentdetails4;
+        }
+
+        /**
+         * Sets the value of the paymentdetails4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setPAYMENTDETAILS4(String value) {
+            this.paymentdetails4 = value;
+        }
+
+        /**
+         * Gets the value of the sndrtorcvrinfo1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSNDRTORCVRINFO1() {
+            return sndrtorcvrinfo1;
+        }
+
+        /**
+         * Sets the value of the sndrtorcvrinfo1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSNDRTORCVRINFO1(String value) {
+            this.sndrtorcvrinfo1 = value;
+        }
+
+        /**
+         * Gets the value of the sndrtorcvrinfo2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSNDRTORCVRINFO2() {
+            return sndrtorcvrinfo2;
+        }
+
+        /**
+         * Sets the value of the sndrtorcvrinfo2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSNDRTORCVRINFO2(String value) {
+            this.sndrtorcvrinfo2 = value;
+        }
+
+        /**
+         * Gets the value of the sndrtorcvrinfo3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSNDRTORCVRINFO3() {
+            return sndrtorcvrinfo3;
+        }
+
+        /**
+         * Sets the value of the sndrtorcvrinfo3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSNDRTORCVRINFO3(String value) {
+            this.sndrtorcvrinfo3 = value;
+        }
+
+        /**
+         * Gets the value of the sndrtorcvrinfo4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSNDRTORCVRINFO4() {
+            return sndrtorcvrinfo4;
+        }
+
+        /**
+         * Sets the value of the sndrtorcvrinfo4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSNDRTORCVRINFO4(String value) {
+            this.sndrtorcvrinfo4 = value;
+        }
+
+        /**
+         * Gets the value of the sndrtorcvrinfo5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSNDRTORCVRINFO5() {
+            return sndrtorcvrinfo5;
+        }
+
+        /**
+         * Sets the value of the sndrtorcvrinfo5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSNDRTORCVRINFO5(String value) {
+            this.sndrtorcvrinfo5 = value;
+        }
+
+        /**
+         * Gets the value of the sndrtorcvrinfo6 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getSNDRTORCVRINFO6() {
+            return sndrtorcvrinfo6;
+        }
+
+        /**
+         * Sets the value of the sndrtorcvrinfo6 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setSNDRTORCVRINFO6(String value) {
+            this.sndrtorcvrinfo6 = value;
+        }
+
+        /**
+         * Gets the value of the orderinginstitution1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getORDERINGINSTITUTION1() {
+            return orderinginstitution1;
+        }
+
+        /**
+         * Sets the value of the orderinginstitution1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setORDERINGINSTITUTION1(String value) {
+            this.orderinginstitution1 = value;
+        }
+
+        /**
+         * Gets the value of the orderinginstitution2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getORDERINGINSTITUTION2() {
+            return orderinginstitution2;
+        }
+
+        /**
+         * Sets the value of the orderinginstitution2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setORDERINGINSTITUTION2(String value) {
+            this.orderinginstitution2 = value;
+        }
+
+        /**
+         * Gets the value of the orderinginstitution3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getORDERINGINSTITUTION3() {
+            return orderinginstitution3;
+        }
+
+        /**
+         * Sets the value of the orderinginstitution3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setORDERINGINSTITUTION3(String value) {
+            this.orderinginstitution3 = value;
+        }
+
+        /**
+         * Gets the value of the orderinginstitution4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getORDERINGINSTITUTION4() {
+            return orderinginstitution4;
+        }
+
+        /**
+         * Sets the value of the orderinginstitution4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setORDERINGINSTITUTION4(String value) {
+            this.orderinginstitution4 = value;
+        }
+
+        /**
+         * Gets the value of the orderingcustomer1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getORDERINGCUSTOMER1() {
+            return orderingcustomer1;
+        }
+
+        /**
+         * Sets the value of the orderingcustomer1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setORDERINGCUSTOMER1(String value) {
+            this.orderingcustomer1 = value;
+        }
+
+        /**
+         * Gets the value of the orderingcustomer2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getORDERINGCUSTOMER2() {
+            return orderingcustomer2;
+        }
+
+        /**
+         * Sets the value of the orderingcustomer2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setORDERINGCUSTOMER2(String value) {
+            this.orderingcustomer2 = value;
+        }
+
+        /**
+         * Gets the value of the orderingcustomer3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getORDERINGCUSTOMER3() {
+            return orderingcustomer3;
+        }
+
+        /**
+         * Sets the value of the orderingcustomer3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setORDERINGCUSTOMER3(String value) {
+            this.orderingcustomer3 = value;
+        }
+
+        /**
+         * Gets the value of the orderingcustomer4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getORDERINGCUSTOMER4() {
+            return orderingcustomer4;
+        }
+
+        /**
+         * Sets the value of the orderingcustomer4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setORDERINGCUSTOMER4(String value) {
+            this.orderingcustomer4 = value;
+        }
+
+        /**
+         * Gets the value of the benefinstitution1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getBENEFINSTITUTION1() {
+            return benefinstitution1;
+        }
+
+        /**
+         * Sets the value of the benefinstitution1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setBENEFINSTITUTION1(String value) {
+            this.benefinstitution1 = value;
+        }
+
+        /**
+         * Gets the value of the benefinstitution2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getBENEFINSTITUTION2() {
+            return benefinstitution2;
+        }
+
+        /**
+         * Sets the value of the benefinstitution2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setBENEFINSTITUTION2(String value) {
+            this.benefinstitution2 = value;
+        }
+
+        /**
+         * Gets the value of the benefinstitution3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getBENEFINSTITUTION3() {
+            return benefinstitution3;
+        }
+
+        /**
+         * Sets the value of the benefinstitution3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setBENEFINSTITUTION3(String value) {
+            this.benefinstitution3 = value;
+        }
+
+        /**
+         * Gets the value of the benefinstitution4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getBENEFINSTITUTION4() {
+            return benefinstitution4;
+        }
+
+        /**
+         * Sets the value of the benefinstitution4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setBENEFINSTITUTION4(String value) {
+            this.benefinstitution4 = value;
+        }
+
+        /**
+         * Gets the value of the ultbeneficiary1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getULTBENEFICIARY1() {
+            return ultbeneficiary1;
+        }
+
+        /**
+         * Sets the value of the ultbeneficiary1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setULTBENEFICIARY1(String value) {
+            this.ultbeneficiary1 = value;
+        }
+
+        /**
+         * Gets the value of the ultbeneficiary2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getULTBENEFICIARY2() {
+            return ultbeneficiary2;
+        }
+
+        /**
+         * Sets the value of the ultbeneficiary2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setULTBENEFICIARY2(String value) {
+            this.ultbeneficiary2 = value;
+        }
+
+        /**
+         * Gets the value of the ultbeneficiary3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getULTBENEFICIARY3() {
+            return ultbeneficiary3;
+        }
+
+        /**
+         * Sets the value of the ultbeneficiary3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setULTBENEFICIARY3(String value) {
+            this.ultbeneficiary3 = value;
+        }
+
+        /**
+         * Gets the value of the ultbeneficiary4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getULTBENEFICIARY4() {
+            return ultbeneficiary4;
+        }
+
+        /**
+         * Sets the value of the ultbeneficiary4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setULTBENEFICIARY4(String value) {
+            this.ultbeneficiary4 = value;
+        }
+
+        /**
+         * Gets the value of the accwithinstn5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getACCWITHINSTN5() {
+            return accwithinstn5;
+        }
+
+        /**
+         * Sets the value of the accwithinstn5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setACCWITHINSTN5(String value) {
+            this.accwithinstn5 = value;
+        }
+
+        /**
+         * Gets the value of the benefinstitution5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getBENEFINSTITUTION5() {
+            return benefinstitution5;
+        }
+
+        /**
+         * Sets the value of the benefinstitution5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setBENEFINSTITUTION5(String value) {
+            this.benefinstitution5 = value;
+        }
+
+        /**
+         * Gets the value of the intermediary5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getINTERMEDIARY5() {
+            return intermediary5;
+        }
+
+        /**
+         * Sets the value of the intermediary5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setINTERMEDIARY5(String value) {
+            this.intermediary5 = value;
+        }
+
+        /**
+         * Gets the value of the intreiminst5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getINTREIMINST5() {
+            return intreiminst5;
+        }
+
+        /**
+         * Sets the value of the intreiminst5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setINTREIMINST5(String value) {
+            this.intreiminst5 = value;
+        }
+
+        /**
+         * Gets the value of the orderingcustomer5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getORDERINGCUSTOMER5() {
+            return orderingcustomer5;
+        }
+
+        /**
+         * Sets the value of the orderingcustomer5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setORDERINGCUSTOMER5(String value) {
+            this.orderingcustomer5 = value;
+        }
+
+        /**
+         * Gets the value of the orderinginstitution5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getORDERINGINSTITUTION5() {
+            return orderinginstitution5;
+        }
+
+        /**
+         * Sets the value of the orderinginstitution5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setORDERINGINSTITUTION5(String value) {
+            this.orderinginstitution5 = value;
+        }
+
+        /**
+         * Gets the value of the rcvrcorresp5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getRCVRCORRESP5() {
+            return rcvrcorresp5;
+        }
+
+        /**
+         * Sets the value of the rcvrcorresp5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setRCVRCORRESP5(String value) {
+            this.rcvrcorresp5 = value;
+        }
+
+        /**
+         * Gets the value of the ultbeneficiary5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getULTBENEFICIARY5() {
+            return ultbeneficiary5;
+        }
+
+        /**
+         * Sets the value of the ultbeneficiary5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setULTBENEFICIARY5(String value) {
+            this.ultbeneficiary5 = value;
+        }
+
+        /**
+         * Gets the value of the benefinst1FORCOVER property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getBENEFINST1FORCOVER() {
+            return benefinst1FORCOVER;
+        }
+
+        /**
+         * Sets the value of the benefinst1FORCOVER property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setBENEFINST1FORCOVER(String value) {
+            this.benefinst1FORCOVER = value;
+        }
+
+        /**
+         * Gets the value of the benefinst2FORCOVER property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getBENEFINST2FORCOVER() {
+            return benefinst2FORCOVER;
+        }
+
+        /**
+         * Sets the value of the benefinst2FORCOVER property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setBENEFINST2FORCOVER(String value) {
+            this.benefinst2FORCOVER = value;
+        }
+
+        /**
+         * Gets the value of the benefinst3FORCOVER property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getBENEFINST3FORCOVER() {
+            return benefinst3FORCOVER;
+        }
+
+        /**
+         * Sets the value of the benefinst3FORCOVER property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setBENEFINST3FORCOVER(String value) {
+            this.benefinst3FORCOVER = value;
+        }
+
+        /**
+         * Gets the value of the benefinst4FORCOVER property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getBENEFINST4FORCOVER() {
+            return benefinst4FORCOVER;
+        }
+
+        /**
+         * Sets the value of the benefinst4FORCOVER property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setBENEFINST4FORCOVER(String value) {
+            this.benefinst4FORCOVER = value;
+        }
+
+        /**
+         * Gets the value of the benefinst5FORCOVER property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getBENEFINST5FORCOVER() {
+            return benefinst5FORCOVER;
+        }
+
+        /**
+         * Sets the value of the benefinst5FORCOVER property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setBENEFINST5FORCOVER(String value) {
+            this.benefinst5FORCOVER = value;
+        }
+
+        /**
+         * Gets the value of the chargesdetails property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getCHARGESDETAILS() {
+            return chargesdetails;
+        }
+
+        /**
+         * Sets the value of the chargesdetails property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setCHARGESDETAILS(String value) {
+            this.chargesdetails = value;
+        }
+
+        /**
+         * Gets the value of the regrep1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getREGREP1() {
+            return regrep1;
+        }
+
+        /**
+         * Sets the value of the regrep1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setREGREP1(String value) {
+            this.regrep1 = value;
+        }
+
+        /**
+         * Gets the value of the regrep2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getREGREP2() {
+            return regrep2;
+        }
+
+        /**
+         * Sets the value of the regrep2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setREGREP2(String value) {
+            this.regrep2 = value;
+        }
+
+        /**
+         * Gets the value of the regrep3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getREGREP3() {
+            return regrep3;
+        }
+
+        /**
+         * Sets the value of the regrep3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setREGREP3(String value) {
+            this.regrep3 = value;
+        }
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "")
+    public static class Total {
+
+
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="FLDCHAR1" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR2" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR3" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR4" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR5" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR7" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR8" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR9" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR10" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR11" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR12" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR13" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR14" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR16" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR17" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR18" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR19" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDCHAR20" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM1" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM2" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM3" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM4" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM5" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM6" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM7" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM8" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM9" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM10" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM11" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM12" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM13" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM14" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM15" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM16" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM19" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDNUM20" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+     *         &lt;element name="FLDDT1" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+     *         &lt;element name="FLDDT2" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+     *         &lt;element name="FLDDT3" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+     *         &lt;element name="FLDDT4" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+     *         &lt;element name="FLDDT5" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+     *         &lt;element name="FLDDT6" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+     *         &lt;element name="FLDDT7" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+     *         &lt;element name="FLDDT8" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+     *         &lt;element name="FLDDT9" type="{http://www.w3.org/2001/XMLSchema}date" minOccurs="0"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "fldchar1",
+        "fldchar2",
+        "fldchar3",
+        "fldchar4",
+        "fldchar5",
+        "fldchar7",
+        "fldchar8",
+        "fldchar9",
+        "fldchar10",
+        "fldchar11",
+        "fldchar12",
+        "fldchar13",
+        "fldchar14",
+        "fldchar16",
+        "fldchar17",
+        "fldchar18",
+        "fldchar19",
+        "fldchar20",
+        "fldnum1",
+        "fldnum2",
+        "fldnum3",
+        "fldnum4",
+        "fldnum5",
+        "fldnum6",
+        "fldnum7",
+        "fldnum8",
+        "fldnum9",
+        "fldnum10",
+        "fldnum11",
+        "fldnum12",
+        "fldnum13",
+        "fldnum14",
+        "fldnum15",
+        "fldnum16",
+        "fldnum19",
+        "fldnum20",
+        "flddt1",
+        "flddt2",
+        "flddt3",
+        "flddt4",
+        "flddt5",
+        "flddt6",
+        "flddt7",
+        "flddt8",
+        "flddt9"
+    })
+    public static class Udfval {
+
+        @XmlElement(name = "FLDCHAR1")
+        protected String fldchar1;
+        @XmlElement(name = "FLDCHAR2")
+        protected String fldchar2;
+        @XmlElement(name = "FLDCHAR3")
+        protected String fldchar3;
+        @XmlElement(name = "FLDCHAR4")
+        protected String fldchar4;
+        @XmlElement(name = "FLDCHAR5")
+        protected String fldchar5;
+        @XmlElement(name = "FLDCHAR7")
+        protected String fldchar7;
+        @XmlElement(name = "FLDCHAR8")
+        protected String fldchar8;
+        @XmlElement(name = "FLDCHAR9")
+        protected String fldchar9;
+        @XmlElement(name = "FLDCHAR10")
+        protected String fldchar10;
+        @XmlElement(name = "FLDCHAR11")
+        protected String fldchar11;
+        @XmlElement(name = "FLDCHAR12")
+        protected String fldchar12;
+        @XmlElement(name = "FLDCHAR13")
+        protected String fldchar13;
+        @XmlElement(name = "FLDCHAR14")
+        protected String fldchar14;
+        @XmlElement(name = "FLDCHAR16")
+        protected String fldchar16;
+        @XmlElement(name = "FLDCHAR17")
+        protected String fldchar17;
+        @XmlElement(name = "FLDCHAR18")
+        protected String fldchar18;
+        @XmlElement(name = "FLDCHAR19")
+        protected String fldchar19;
+        @XmlElement(name = "FLDCHAR20")
+        protected String fldchar20;
+        @XmlElement(name = "FLDNUM1")
+        protected BigDecimal fldnum1;
+        @XmlElement(name = "FLDNUM2")
+        protected BigDecimal fldnum2;
+        @XmlElement(name = "FLDNUM3")
+        protected BigDecimal fldnum3;
+        @XmlElement(name = "FLDNUM4")
+        protected BigDecimal fldnum4;
+        @XmlElement(name = "FLDNUM5")
+        protected BigDecimal fldnum5;
+        @XmlElement(name = "FLDNUM6")
+        protected BigDecimal fldnum6;
+        @XmlElement(name = "FLDNUM7")
+        protected BigDecimal fldnum7;
+        @XmlElement(name = "FLDNUM8")
+        protected BigDecimal fldnum8;
+        @XmlElement(name = "FLDNUM9")
+        protected BigDecimal fldnum9;
+        @XmlElement(name = "FLDNUM10")
+        protected BigDecimal fldnum10;
+        @XmlElement(name = "FLDNUM11")
+        protected BigDecimal fldnum11;
+        @XmlElement(name = "FLDNUM12")
+        protected BigDecimal fldnum12;
+        @XmlElement(name = "FLDNUM13")
+        protected BigDecimal fldnum13;
+        @XmlElement(name = "FLDNUM14")
+        protected BigDecimal fldnum14;
+        @XmlElement(name = "FLDNUM15")
+        protected BigDecimal fldnum15;
+        @XmlElement(name = "FLDNUM16")
+        protected BigDecimal fldnum16;
+        @XmlElement(name = "FLDNUM19")
+        protected BigDecimal fldnum19;
+        @XmlElement(name = "FLDNUM20")
+        protected BigDecimal fldnum20;
+        @XmlElement(name = "FLDDT1")
+        @XmlSchemaType(name = "date")
+        protected XMLGregorianCalendar flddt1;
+        @XmlElement(name = "FLDDT2")
+        @XmlSchemaType(name = "date")
+        protected XMLGregorianCalendar flddt2;
+        @XmlElement(name = "FLDDT3")
+        @XmlSchemaType(name = "date")
+        protected XMLGregorianCalendar flddt3;
+        @XmlElement(name = "FLDDT4")
+        @XmlSchemaType(name = "date")
+        protected XMLGregorianCalendar flddt4;
+        @XmlElement(name = "FLDDT5")
+        @XmlSchemaType(name = "date")
+        protected XMLGregorianCalendar flddt5;
+        @XmlElement(name = "FLDDT6")
+        @XmlSchemaType(name = "date")
+        protected XMLGregorianCalendar flddt6;
+        @XmlElement(name = "FLDDT7")
+        @XmlSchemaType(name = "date")
+        protected XMLGregorianCalendar flddt7;
+        @XmlElement(name = "FLDDT8")
+        @XmlSchemaType(name = "date")
+        protected XMLGregorianCalendar flddt8;
+        @XmlElement(name = "FLDDT9")
+        @XmlSchemaType(name = "date")
+        protected XMLGregorianCalendar flddt9;
+
+        /**
+         * Gets the value of the fldchar1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR1() {
+            return fldchar1;
+        }
+
+        /**
+         * Sets the value of the fldchar1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR1(String value) {
+            this.fldchar1 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR2() {
+            return fldchar2;
+        }
+
+        /**
+         * Sets the value of the fldchar2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR2(String value) {
+            this.fldchar2 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR3() {
+            return fldchar3;
+        }
+
+        /**
+         * Sets the value of the fldchar3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR3(String value) {
+            this.fldchar3 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR4() {
+            return fldchar4;
+        }
+
+        /**
+         * Sets the value of the fldchar4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR4(String value) {
+            this.fldchar4 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR5() {
+            return fldchar5;
+        }
+
+        /**
+         * Sets the value of the fldchar5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR5(String value) {
+            this.fldchar5 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar7 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR7() {
+            return fldchar7;
+        }
+
+        /**
+         * Sets the value of the fldchar7 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR7(String value) {
+            this.fldchar7 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar8 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR8() {
+            return fldchar8;
+        }
+
+        /**
+         * Sets the value of the fldchar8 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR8(String value) {
+            this.fldchar8 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar9 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR9() {
+            return fldchar9;
+        }
+
+        /**
+         * Sets the value of the fldchar9 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR9(String value) {
+            this.fldchar9 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar10 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR10() {
+            return fldchar10;
+        }
+
+        /**
+         * Sets the value of the fldchar10 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR10(String value) {
+            this.fldchar10 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar11 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR11() {
+            return fldchar11;
+        }
+
+        /**
+         * Sets the value of the fldchar11 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR11(String value) {
+            this.fldchar11 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar12 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR12() {
+            return fldchar12;
+        }
+
+        /**
+         * Sets the value of the fldchar12 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR12(String value) {
+            this.fldchar12 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar13 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR13() {
+            return fldchar13;
+        }
+
+        /**
+         * Sets the value of the fldchar13 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR13(String value) {
+            this.fldchar13 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar14 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR14() {
+            return fldchar14;
+        }
+
+        /**
+         * Sets the value of the fldchar14 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR14(String value) {
+            this.fldchar14 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar16 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR16() {
+            return fldchar16;
+        }
+
+        /**
+         * Sets the value of the fldchar16 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR16(String value) {
+            this.fldchar16 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar17 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR17() {
+            return fldchar17;
+        }
+
+        /**
+         * Sets the value of the fldchar17 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR17(String value) {
+            this.fldchar17 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar18 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR18() {
+            return fldchar18;
+        }
+
+        /**
+         * Sets the value of the fldchar18 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR18(String value) {
+            this.fldchar18 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar19 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR19() {
+            return fldchar19;
+        }
+
+        /**
+         * Sets the value of the fldchar19 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR19(String value) {
+            this.fldchar19 = value;
+        }
+
+        /**
+         * Gets the value of the fldchar20 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link String }
+         *     
+         */
+        public String getFLDCHAR20() {
+            return fldchar20;
+        }
+
+        /**
+         * Sets the value of the fldchar20 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link String }
+         *     
+         */
+        public void setFLDCHAR20(String value) {
+            this.fldchar20 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM1() {
+            return fldnum1;
+        }
+
+        /**
+         * Sets the value of the fldnum1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM1(BigDecimal value) {
+            this.fldnum1 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM2() {
+            return fldnum2;
+        }
+
+        /**
+         * Sets the value of the fldnum2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM2(BigDecimal value) {
+            this.fldnum2 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM3() {
+            return fldnum3;
+        }
+
+        /**
+         * Sets the value of the fldnum3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM3(BigDecimal value) {
+            this.fldnum3 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM4() {
+            return fldnum4;
+        }
+
+        /**
+         * Sets the value of the fldnum4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM4(BigDecimal value) {
+            this.fldnum4 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM5() {
+            return fldnum5;
+        }
+
+        /**
+         * Sets the value of the fldnum5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM5(BigDecimal value) {
+            this.fldnum5 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum6 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM6() {
+            return fldnum6;
+        }
+
+        /**
+         * Sets the value of the fldnum6 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM6(BigDecimal value) {
+            this.fldnum6 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum7 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM7() {
+            return fldnum7;
+        }
+
+        /**
+         * Sets the value of the fldnum7 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM7(BigDecimal value) {
+            this.fldnum7 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum8 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM8() {
+            return fldnum8;
+        }
+
+        /**
+         * Sets the value of the fldnum8 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM8(BigDecimal value) {
+            this.fldnum8 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum9 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM9() {
+            return fldnum9;
+        }
+
+        /**
+         * Sets the value of the fldnum9 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM9(BigDecimal value) {
+            this.fldnum9 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum10 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM10() {
+            return fldnum10;
+        }
+
+        /**
+         * Sets the value of the fldnum10 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM10(BigDecimal value) {
+            this.fldnum10 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum11 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM11() {
+            return fldnum11;
+        }
+
+        /**
+         * Sets the value of the fldnum11 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM11(BigDecimal value) {
+            this.fldnum11 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum12 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM12() {
+            return fldnum12;
+        }
+
+        /**
+         * Sets the value of the fldnum12 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM12(BigDecimal value) {
+            this.fldnum12 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum13 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM13() {
+            return fldnum13;
+        }
+
+        /**
+         * Sets the value of the fldnum13 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM13(BigDecimal value) {
+            this.fldnum13 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum14 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM14() {
+            return fldnum14;
+        }
+
+        /**
+         * Sets the value of the fldnum14 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM14(BigDecimal value) {
+            this.fldnum14 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum15 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM15() {
+            return fldnum15;
+        }
+
+        /**
+         * Sets the value of the fldnum15 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM15(BigDecimal value) {
+            this.fldnum15 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum16 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM16() {
+            return fldnum16;
+        }
+
+        /**
+         * Sets the value of the fldnum16 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM16(BigDecimal value) {
+            this.fldnum16 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum19 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM19() {
+            return fldnum19;
+        }
+
+        /**
+         * Sets the value of the fldnum19 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM19(BigDecimal value) {
+            this.fldnum19 = value;
+        }
+
+        /**
+         * Gets the value of the fldnum20 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public BigDecimal getFLDNUM20() {
+            return fldnum20;
+        }
+
+        /**
+         * Sets the value of the fldnum20 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link BigDecimal }
+         *     
+         */
+        public void setFLDNUM20(BigDecimal value) {
+            this.fldnum20 = value;
+        }
+
+        /**
+         * Gets the value of the flddt1 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public XMLGregorianCalendar getFLDDT1() {
+            return flddt1;
+        }
+
+        /**
+         * Sets the value of the flddt1 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public void setFLDDT1(XMLGregorianCalendar value) {
+            this.flddt1 = value;
+        }
+
+        /**
+         * Gets the value of the flddt2 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public XMLGregorianCalendar getFLDDT2() {
+            return flddt2;
+        }
+
+        /**
+         * Sets the value of the flddt2 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public void setFLDDT2(XMLGregorianCalendar value) {
+            this.flddt2 = value;
+        }
+
+        /**
+         * Gets the value of the flddt3 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public XMLGregorianCalendar getFLDDT3() {
+            return flddt3;
+        }
+
+        /**
+         * Sets the value of the flddt3 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public void setFLDDT3(XMLGregorianCalendar value) {
+            this.flddt3 = value;
+        }
+
+        /**
+         * Gets the value of the flddt4 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public XMLGregorianCalendar getFLDDT4() {
+            return flddt4;
+        }
+
+        /**
+         * Sets the value of the flddt4 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public void setFLDDT4(XMLGregorianCalendar value) {
+            this.flddt4 = value;
+        }
+
+        /**
+         * Gets the value of the flddt5 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public XMLGregorianCalendar getFLDDT5() {
+            return flddt5;
+        }
+
+        /**
+         * Sets the value of the flddt5 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public void setFLDDT5(XMLGregorianCalendar value) {
+            this.flddt5 = value;
+        }
+
+        /**
+         * Gets the value of the flddt6 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public XMLGregorianCalendar getFLDDT6() {
+            return flddt6;
+        }
+
+        /**
+         * Sets the value of the flddt6 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public void setFLDDT6(XMLGregorianCalendar value) {
+            this.flddt6 = value;
+        }
+
+        /**
+         * Gets the value of the flddt7 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public XMLGregorianCalendar getFLDDT7() {
+            return flddt7;
+        }
+
+        /**
+         * Sets the value of the flddt7 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public void setFLDDT7(XMLGregorianCalendar value) {
+            this.flddt7 = value;
+        }
+
+        /**
+         * Gets the value of the flddt8 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public XMLGregorianCalendar getFLDDT8() {
+            return flddt8;
+        }
+
+        /**
+         * Sets the value of the flddt8 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public void setFLDDT8(XMLGregorianCalendar value) {
+            this.flddt8 = value;
+        }
+
+        /**
+         * Gets the value of the flddt9 property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public XMLGregorianCalendar getFLDDT9() {
+            return flddt9;
+        }
+
+        /**
+         * Sets the value of the flddt9 property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link XMLGregorianCalendar }
+         *     
+         */
+        public void setFLDDT9(XMLGregorianCalendar value) {
+            this.flddt9 = value;
+        }
+
+    }
+
+}

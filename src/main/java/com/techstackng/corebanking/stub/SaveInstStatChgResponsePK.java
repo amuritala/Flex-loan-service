@@ -1,0 +1,178 @@
+
+package com.techstackng.corebanking.stub;
+
+import java.math.BigDecimal;
+import javax.xml.datatype.XMLGregorianCalendar;
+import jakarta.xml.bind.annotation.XmlAccessType;
+import jakarta.xml.bind.annotation.XmlAccessorType;
+import jakarta.xml.bind.annotation.XmlElement;
+import jakarta.xml.bind.annotation.XmlSchemaType;
+import jakarta.xml.bind.annotation.XmlType;
+
+
+/**
+ * <p>Java class for SaveInstStatChgResponsePK complex type.
+ * 
+ * <p>The following schema fragment specifies the expected content contained within this class.
+ * 
+ * <pre>
+ * &lt;complexType name="SaveInstStatChgResponsePK"&gt;
+ *   &lt;complexContent&gt;
+ *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *       &lt;sequence&gt;
+ *         &lt;element name="ACCNO" type="{http://www.w3.org/2001/XMLSchema}string"/&gt;
+ *         &lt;element name="BRN" type="{http://www.w3.org/2001/XMLSchema}string"/&gt;
+ *         &lt;element name="COMPNAME" type="{http://www.w3.org/2001/XMLSchema}string"/&gt;
+ *         &lt;element name="SCHDUEDT" type="{http://www.w3.org/2001/XMLSchema}date"/&gt;
+ *         &lt;element name="ESN" type="{http://www.w3.org/2001/XMLSchema}decimal" minOccurs="0"/&gt;
+ *       &lt;/sequence&gt;
+ *     &lt;/restriction&gt;
+ *   &lt;/complexContent&gt;
+ * &lt;/complexType&gt;
+ * </pre>
+ * 
+ * 
+ */
+@XmlAccessorType(XmlAccessType.FIELD)
+@XmlType(name = "SaveInstStatChgResponsePK", propOrder = {
+    "accno",
+    "brn",
+    "compname",
+    "schduedt",
+    "esn"
+})
+public class SaveInstStatChgResponsePK {
+
+    @XmlElement(name = "ACCNO", required = true)
+    protected String accno;
+    @XmlElement(name = "BRN", required = true)
+    protected String brn;
+    @XmlElement(name = "COMPNAME", required = true)
+    protected String compname;
+    @XmlElement(name = "SCHDUEDT", required = true)
+    @XmlSchemaType(name = "date")
+    protected XMLGregorianCalendar schduedt;
+    @XmlElement(name = "ESN")
+    protected BigDecimal esn;
+
+    /**
+     * Gets the value of the accno property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getACCNO() {
+        return accno;
+    }
+
+    /**
+     * Sets the value of the accno property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setACCNO(String value) {
+        this.accno = value;
+    }
+
+    /**
+     * Gets the value of the brn property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getBRN() {
+        return brn;
+    }
+
+    /**
+     * Sets the value of the brn property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setBRN(String value) {
+        this.brn = value;
+    }
+
+    /**
+     * Gets the value of the compname property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getCOMPNAME() {
+        return compname;
+    }
+
+    /**
+     * Sets the value of the compname property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setCOMPNAME(String value) {
+        this.compname = value;
+    }
+
+    /**
+     * Gets the value of the schduedt property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link XMLGregorianCalendar }
+     *     
+     */
+    public XMLGregorianCalendar getSCHDUEDT() {
+        return schduedt;
+    }
+
+    /**
+     * Sets the value of the schduedt property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link XMLGregorianCalendar }
+     *     
+     */
+    public void setSCHDUEDT(XMLGregorianCalendar value) {
+        this.schduedt = value;
+    }
+
+    /**
+     * Gets the value of the esn property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link BigDecimal }
+     *     
+     */
+    public BigDecimal getESN() {
+        return esn;
+    }
+
+    /**
+     * Sets the value of the esn property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link BigDecimal }
+     *     
+     */
+    public void setESN(BigDecimal value) {
+        this.esn = value;
+    }
+
+}

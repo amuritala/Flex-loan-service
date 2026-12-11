@@ -1,0 +1,157 @@
+
+package com.techstackng.corebanking.stub;
+
+import jakarta.xml.bind.annotation.XmlAccessType;
+import jakarta.xml.bind.annotation.XmlAccessorType;
+import jakarta.xml.bind.annotation.XmlElement;
+import jakarta.xml.bind.annotation.XmlRootElement;
+import jakarta.xml.bind.annotation.XmlType;
+
+
+/**
+ * <p>Java class for anonymous complex type.
+ * 
+ * <p>The following schema fragment specifies the expected content contained within this class.
+ * 
+ * <pre>
+ * &lt;complexType&gt;
+ *   &lt;complexContent&gt;
+ *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *       &lt;sequence&gt;
+ *         &lt;element name="FCUBS_HEADER" type="{http://fcubs.ofss.com/service/FCUBSCLService}FCUBS_HEADERType"/&gt;
+ *         &lt;element name="FCUBS_BODY"&gt;
+ *           &lt;complexType&gt;
+ *             &lt;complexContent&gt;
+ *               &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+ *                 &lt;sequence&gt;
+ *                   &lt;element name="Cltms-Check-List-Master-Full" type="{http://fcubs.ofss.com/service/FCUBSCLService}CheckListMaint-Full-Type"/&gt;
+ *                 &lt;/sequence&gt;
+ *               &lt;/restriction&gt;
+ *             &lt;/complexContent&gt;
+ *           &lt;/complexType&gt;
+ *         &lt;/element&gt;
+ *       &lt;/sequence&gt;
+ *     &lt;/restriction&gt;
+ *   &lt;/complexContent&gt;
+ * &lt;/complexType&gt;
+ * </pre>
+ * 
+ * 
+ */
+@XmlAccessorType(XmlAccessType.FIELD)
+@XmlType(name = "", propOrder = {
+    "fcubsheader",
+    "fcubsbody"
+})
+@XmlRootElement(name = "REOPENCHECKLIST_FSFS_REQ")
+public class REOPENCHECKLISTFSFSREQ {
+
+    @XmlElement(name = "FCUBS_HEADER", required = true)
+    protected FCUBSHEADERType fcubsheader;
+    @XmlElement(name = "FCUBS_BODY", required = true)
+    protected REOPENCHECKLISTFSFSREQ.FCUBSBODY fcubsbody;
+
+    /**
+     * Gets the value of the fcubsheader property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link FCUBSHEADERType }
+     *     
+     */
+    public FCUBSHEADERType getFCUBSHEADER() {
+        return fcubsheader;
+    }
+
+    /**
+     * Sets the value of the fcubsheader property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link FCUBSHEADERType }
+     *     
+     */
+    public void setFCUBSHEADER(FCUBSHEADERType value) {
+        this.fcubsheader = value;
+    }
+
+    /**
+     * Gets the value of the fcubsbody property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link REOPENCHECKLISTFSFSREQ.FCUBSBODY }
+     *     
+     */
+    public REOPENCHECKLISTFSFSREQ.FCUBSBODY getFCUBSBODY() {
+        return fcubsbody;
+    }
+
+    /**
+     * Sets the value of the fcubsbody property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link REOPENCHECKLISTFSFSREQ.FCUBSBODY }
+     *     
+     */
+    public void setFCUBSBODY(REOPENCHECKLISTFSFSREQ.FCUBSBODY value) {
+        this.fcubsbody = value;
+    }
+
+
+    /**
+     * <p>Java class for anonymous complex type.
+     * 
+     * <p>The following schema fragment specifies the expected content contained within this class.
+     * 
+     * <pre>
+     * &lt;complexType&gt;
+     *   &lt;complexContent&gt;
+     *     &lt;restriction base="{http://www.w3.org/2001/XMLSchema}anyType"&gt;
+     *       &lt;sequence&gt;
+     *         &lt;element name="Cltms-Check-List-Master-Full" type="{http://fcubs.ofss.com/service/FCUBSCLService}CheckListMaint-Full-Type"/&gt;
+     *       &lt;/sequence&gt;
+     *     &lt;/restriction&gt;
+     *   &lt;/complexContent&gt;
+     * &lt;/complexType&gt;
+     * </pre>
+     * 
+     * 
+     */
+    @XmlAccessorType(XmlAccessType.FIELD)
+    @XmlType(name = "", propOrder = {
+        "cltmsCheckListMasterFull"
+    })
+    public static class FCUBSBODY {
+
+        @XmlElement(name = "Cltms-Check-List-Master-Full", required = true)
+        protected CheckListMaintFullType cltmsCheckListMasterFull;
+
+        /**
+         * Gets the value of the cltmsCheckListMasterFull property.
+         * 
+         * @return
+         *     possible object is
+         *     {@link CheckListMaintFullType }
+         *     
+         */
+        public CheckListMaintFullType getCltmsCheckListMasterFull() {
+            return cltmsCheckListMasterFull;
+        }
+
+        /**
+         * Sets the value of the cltmsCheckListMasterFull property.
+         * 
+         * @param value
+         *     allowed object is
+         *     {@link CheckListMaintFullType }
+         *     
+         */
+        public void setCltmsCheckListMasterFull(CheckListMaintFullType value) {
+            this.cltmsCheckListMasterFull = value;
+        }
+
+    }
+
+}
